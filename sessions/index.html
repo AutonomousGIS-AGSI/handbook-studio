@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="All Handbook Studio retrieval sessions from the evaluation, with and without automatically generated handbooks.">
+<title>Retrieval Sessions | Handbook Studio</title>
+<link rel="stylesheet" href="sessions.css">
+</head>
+<body>
+<a class="skip-link" href="#main-content">Skip to content</a>
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="../index.html"><img src="../assets/GIS-Coscientist_logo.png" alt="">Handbook Studio</a>
+    <nav class="site-nav" aria-label="Main navigation">
+      <a href="../index.html#about">About</a>
+      <a href="../index.html#framework">Framework</a>
+      <a href="../index.html#studio">Handbook Studio</a>
+      <a href="../index.html#evaluation">Evaluation</a>
+      <a href="index.html" aria-current="page">Sessions</a>
+      <a class="gibd-logo-link" href="https://giscience.psu.edu" target="_blank" rel="noopener noreferrer"><img src="../assets/gibd_logo.png" alt="GIBD at Penn State"></a>
+    </nav>
+  </div>
+</header>
+<main id="main-content" tabindex="-1">
+  <div class="page-head">
+    <div class="wrap">
+      <p class="crumbs"><a href="../index.html">Home</a> / Sessions</p>
+      <h1>Retrieval sessions</h1>
+      <p class="lede">The full record of every retrieval session in the evaluation: the generated handbook, each retrieval attempt and its code, the HTTP requests, the files produced, and any handbook refinement.</p>
+    </div>
+  </div>
+  <div class="wrap">
+    <h2 id="featured">Sessions shown in the paper</h2>
+    <p class="muted">Handbook-guided sessions used as examples in the paper's figures, one or more per access mechanism.</p>
+    <div class="featured" id="featured-list"></div>
+
+    <h2 id="all">All sessions</h2>
+    <p class="muted">The same retrieval tasks were run <strong>with</strong> an automatically generated handbook and <strong>without</strong> one (the control condition).</p>
+    <div class="filters">
+      <div class="segmented" role="group" aria-label="Condition">
+        <button type="button" data-condition="with_handbook" aria-pressed="true">With handbook</button>
+        <button type="button" data-condition="no_handbook" aria-pressed="false">Without handbook</button>
+        <button type="button" data-condition="" aria-pressed="false">All</button>
+      </div>
+      <label>Access mechanism
+        <select id="f-mech"><option value="">All mechanisms</option></select>
+      </label>
+      <label>Studio check
+        <select id="f-outcome">
+          <option value="">Any result</option>
+          <option value="passed">Passed</option>
+          <option value="failed">Failed</option>
+        </select>
+      </label>
+    </div>
+    <p class="count" id="count" aria-live="polite"></p>
+    <div class="table-wrap">
+      <table>
+        <thead><tr>
+          <th scope="col">Retrieval task</th>
+          <th scope="col">Mechanism</th>
+          <th scope="col">Condition</th>
+          <th scope="col">Studio check</th>
+          <th scope="col" class="num">Runs</th>
+          <th scope="col" class="num">Time</th>
+        </tr></thead>
+        <tbody id="rows"><tr><td colspan="6">Loading sessions…</td></tr></tbody>
+      </table>
+    </div>
+    <p class="note">"Studio check" is Handbook Studio's automatic check that the run produced a non-empty output file. The verified completion reported in the paper was judged separately, by inspecting each output against its task, so a run can pass this check and still count as partial in the paper (for example, a raster of the wrong product).</p>
+  </div>
+</main>
+<footer><div class="wrap site-footer">
+  <span>Handbook Studio &middot; Autonomous Geospatial Scientific Inquiry (AGSI)</span>
+  <span><a href="https://github.com/AutonomousGIS-AGSI/handbook-studio">View on GitHub</a></span>
+</div></footer>
+<script src="common.js"></script>
+<script>
+(async () => {
+  const rowsEl = document.getElementById('rows');
+  let data;
+  try {
+    data = await (await fetch('data/index.json')).json();
+  } catch (e) {
+    rowsEl.innerHTML = '<tr><td colspan="6">The session list could not be loaded.</td></tr>';
+    return;
+  }
+  const { mechanisms, sessions } = data;
+  const mechLabel = (m) => mechanisms[m] || m || '—';
+
+  // Featured cards
+  document.getElementById('featured-list').innerHTML = sessions.filter((s) => s.featured).map((s) => `
+    <a class="case" href="view.html?id=${encodeURIComponent(s.id)}">
+      <span class="num">${esc(mechLabel(s.mechanism))}</span>
+      <h3>${esc(s.source)}</h3>
+      <p>${esc(shorten(s.task, 150))}</p>
+      <span class="open">View session</span>
+    </a>`).join('');
+
+  // Mechanism filter options (in table order, de-duplicated by label)
+  const sel = document.getElementById('f-mech');
+  const seen = new Set();
+  Object.entries(mechanisms).forEach(([key, label]) => {
+    if (seen.has(label)) return;
+    seen.add(label);
+    sel.insertAdjacentHTML('beforeend', `<option value="${esc(label)}">${esc(label)}</option>`);
+  });
+
+  const state = { condition: 'with_handbook', mech: '', outcome: '' };
+  try {
+    const saved = new URLSearchParams(location.hash.slice(1));
+    if (saved.has('c')) state.condition = saved.get('c');
+    if (saved.has('m')) state.mech = saved.get('m');
+    if (saved.has('o')) state.outcome = saved.get('o');
+  } catch (_) {}
+
+  const buttons = [...document.querySelectorAll('.segmented button')];
+  const render = () => {
+    buttons.forEach((b) => b.setAttribute('aria-pressed', String(b.dataset.condition === state.condition)));
+    sel.value = state.mech;
+    document.getElementById('f-outcome').value = state.outcome;
+    const list = sessions.filter((s) =>
+      (!state.condition || s.condition === state.condition)
+      && (!state.mech || mechLabel(s.mechanism) === state.mech)
+      && (!state.outcome || s.outcome === state.outcome));
+    document.getElementById('count').textContent =
+      `${list.length} session${list.length === 1 ? '' : 's'}`;
+    rowsEl.innerHTML = list.map((s) => `
+      <tr>
+        <td><a class="task-link" href="view.html?id=${encodeURIComponent(s.id)}">${esc(shorten(s.task, 160))}</a><span class="src">${esc(s.source)}</span></td>
+        <td>${esc(mechLabel(s.mechanism))}</td>
+        <td>${conditionBadge(s.condition)}</td>
+        <td>${outcomeBadge(s.outcome)}</td>
+        <td class="num">${s.runs}${s.refinements ? ` <span class="muted">(${s.refinements} refined)</span>` : ''}</td>
+        <td class="num">${fmtSeconds(s.seconds)}</td>
+      </tr>`).join('') || '<tr><td colspan="6">No sessions match these filters.</td></tr>';
+    const h = new URLSearchParams({ c: state.condition, m: state.mech, o: state.outcome });
+    history.replaceState(null, '', '#' + h.toString());
+  };
+  buttons.forEach((b) => b.addEventListener('click', () => { state.condition = b.dataset.condition; render(); }));
+  sel.addEventListener('change', () => { state.mech = sel.value; render(); });
+  document.getElementById('f-outcome').addEventListener('change', (e) => { state.outcome = e.target.value; render(); });
+  render();
+})();
+</script>
+</body>
+</html>
