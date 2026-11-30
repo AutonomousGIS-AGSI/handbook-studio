@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Handbook Studio: a framework that lets GIS agents onboard new geospatial data sources by generating, verifying, and reusing data source handbooks.">
+<title>Handbook Studio | Geospatial Data Source Onboarding</title>
+<style>
+  :root {
+    color-scheme: light;
+    --bg: #f6f8fa;
+    --panel: #fff;
+    --border: #d8e2e6;
+    --text: #142b3c;
+    --muted: #42596a;
+    --accent: #00675f;
+    --heading: Georgia, "Times New Roman", serif;
+  }
+
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--text);
+    font: 1rem/1.6 system-ui, sans-serif;
+  }
+  a { color: var(--accent); }
+  a:focus-visible { outline: 3px solid #00675f; outline-offset: 4px; }
+  .wrap { width: min(1100px, calc(100% - clamp(2rem, 6vw, 5rem))); margin-inline: auto; }
+  .skip-link { position: absolute; top: .75rem; left: .75rem; padding: .6rem 1rem; background: white; z-index: 1; }
+  .skip-link:not(:focus) { clip-path: inset(50%); }
+
+  .site-header { background: var(--panel); border-bottom: 1px solid var(--border); }
+  .header-inner, .site-footer {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: .75rem 2rem;
+  }
+  .header-inner { padding-block: 1rem; }
+  .brand { display: inline-flex; align-items: center; gap: .55rem; color: var(--text); font-weight: 750; text-decoration: none; }
+  .brand img { display: block; height: 32px; width: auto; }
+  .site-nav { display: flex; align-items: center; flex-wrap: wrap; gap: .15rem 1.25rem; }
+  .site-nav .gibd-logo-link { display: inline-flex; align-items: center; }
+  .gibd-logo-link img { display: block; height: 27px; width: auto; }
+  .site-nav a { padding-block: .35rem; color: var(--muted); font-size: .94rem; font-weight: 600; text-decoration: none; }
+  .site-nav a:hover { color: var(--accent); text-decoration: underline; text-underline-offset: .25em; }
+
+  .hero {
+    background: radial-gradient(ellipse at top right, #dcefe9, transparent 62%), #edf6f3;
+    border-bottom: 1px solid var(--border);
+    padding-block: clamp(2.75rem, 6vw, 5rem);
+  }
+  .eyebrow { margin: 0 0 .8rem; color: var(--accent); font-size: .875rem; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; }
+  h1, .section-title { font-family: var(--heading); font-weight: 400; line-height: 1.12; }
+  h1 { margin: 0; font-size: clamp(2.5rem, 6vw, 4.75rem); letter-spacing: -.045em; }
+  .lede { margin: 1.15rem 0 0; max-width: 48rem; color: var(--muted); font-size: clamp(1.06rem, 2vw, 1.24rem); }
+  .hero-actions { display: flex; flex-wrap: wrap; gap: .75rem; margin-top: 1.65rem; }
+  .button { padding: .7rem 1.1rem; border: 1px solid var(--accent); border-radius: .4rem; font-weight: 650; text-decoration: none; background: var(--panel); }
+  .button:hover { background: #e3f2ee; }
+  .launch { background: var(--accent); color: white; }
+  .launch:hover { background: #00534d; }
+
+  main section { margin-block: clamp(2.5rem, 5vw, 3.75rem); scroll-margin-top: 1.5rem; }
+  .section-title { margin: 0 0 .7rem; font-size: clamp(1.75rem, 3vw, 2.25rem); letter-spacing: -.025em; }
+  .section-intro { margin: 0 0 1.5rem; color: var(--muted); }
+  .sub-title { margin: 1.75rem 0 .55rem; font-size: 1.2rem; line-height: 1.3; }
+  .content > section { margin-block: 0; padding-block: clamp(2.25rem, 5vw, 3.5rem); }
+  .content > section + section { border-top: 1px solid var(--border); }
+
+  .figure { margin: 1.5rem 0 0; padding: 1rem; background: white; border: 1px solid var(--border); border-radius: .65rem; }
+  .figure img { display: block; width: 100%; height: auto; }
+  .figure figcaption { margin-top: .75rem; color: var(--muted); font-size: .92rem; }
+  .figure.narrow { max-width: 30rem; }
+
+  .stages { display: grid; gap: .75rem; margin: 1.5rem 0 0; padding: 0; list-style: none; counter-reset: stage; }
+  .stages li { position: relative; padding: .9rem 1rem .9rem 3.25rem; background: var(--panel); border: 1px solid var(--border); border-radius: .55rem; }
+  .stages li::before {
+    counter-increment: stage;
+    content: counter(stage);
+    position: absolute; left: 1rem; top: .9rem;
+    display: grid; place-items: center;
+    width: 1.6rem; height: 1.6rem; border-radius: 50%;
+    background: var(--accent); color: white; font-size: .85rem; font-weight: 700;
+  }
+  .stages strong { display: block; }
+  .stages span { color: var(--muted); }
+
+  .studio { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 20rem); gap: 2rem; align-items: start; }
+  .studio .figure { margin-top: 0; }
+  .studio ol { margin: 0 0 1.25rem; padding-left: 1.25rem; }
+  .studio li { margin-block: .45rem; }
+  @media (max-width: 52rem) { .studio { grid-template-columns: minmax(0, 1fr); } }
+
+  .stats { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 15rem), 1fr)); gap: 1rem; }
+  .stat { padding: 1.15rem 1.25rem; background: var(--panel); border: 1px solid var(--border); border-radius: .65rem; }
+  .stat .value { display: block; font-family: var(--heading); font-size: 2.1rem; line-height: 1.15; color: var(--accent); }
+  .stat .label { display: block; margin-top: .35rem; font-weight: 650; }
+  .stat .meta { display: block; margin-top: .25rem; color: var(--muted); font-size: .92rem; }
+
+  .table-wrap { overflow-x: auto; margin-top: 1rem; background: var(--panel); border: 1px solid var(--border); border-radius: .65rem; }
+  table { width: 100%; border-collapse: collapse; font-size: .95rem; }
+  th, td { padding: .7rem 1rem; text-align: left; vertical-align: top; border-bottom: 1px solid var(--border); }
+  tr:last-child td { border-bottom: 0; }
+  th { background: #edf6f3; font-weight: 700; }
+  td:first-child { font-weight: 650; white-space: nowrap; }
+
+  .resources { display: grid; gap: 1rem; grid-template-columns: repeat(auto-fit, minmax(min(100%, 20rem), 1fr)); }
+  .resource {
+    display: grid; gap: .3rem; align-content: start;
+    border: 1px solid var(--border); border-radius: .65rem; padding: 1.25rem;
+    background: var(--panel); text-decoration: none; color: var(--text);
+    transition: border-color .15s, background .15s;
+  }
+  a.resource:hover { border-color: var(--accent); background: #f4fbf8; }
+  a.resource:hover .label { text-decoration: underline; text-underline-offset: .2em; }
+  .resource .label { font-weight: 700; }
+  .resource .meta { color: var(--muted); font-size: .9rem; }
+  .resource.pending { border-style: dashed; }
+
+  .source-list { margin: 0; padding-left: 1.25rem; }
+  .source-list li { margin-block: .45rem; }
+
+  .layout { display: grid; grid-template-columns: 10.5rem minmax(0, 1fr); gap: 3rem; align-items: start; }
+  .toc { position: sticky; top: 0; max-height: 100vh; overflow-y: auto; padding-block: clamp(2.25rem, 5vw, 3.5rem) 1.5rem; }
+  .toc p { margin: 0 0 .6rem; font-size: .9rem; font-weight: 700; }
+  .toc a { display: block; padding: .32rem 0; color: var(--muted); font-size: .9rem; line-height: 1.4; text-decoration: none; }
+  .toc a:hover { color: var(--accent); }
+  .toc a.active { color: var(--accent); font-weight: 650; }
+  @media (max-width: 60rem) {
+    .layout { display: block; }
+    .toc { display: none; }
+  }
+  @media (max-width: 44rem) {
+    .header-inner { gap: .6rem; }
+    .site-nav { flex-basis: 100%; gap: .1rem .9rem; }
+    .site-nav a { font-size: .88rem; }
+  }
+
+  footer { border-top: 1px solid var(--border); background: var(--panel); }
+  .site-footer { padding-block: 1.5rem; color: var(--muted); font-size: .9rem; }
+
+  @media (prefers-reduced-motion: reduce) {
+    .resource { transition: none; }
+  }
+</style>
+</head>
+<body id="overview">
+<a class="skip-link" href="#main-content">Skip to content</a>
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="#overview">
+      <img src="assets/GIS-Coscientist_logo.png" alt="">
+      Handbook Studio
+    </a>
+    <nav class="site-nav" aria-label="Main navigation">
+      <a href="#about">About</a>
+      <a href="#framework">Framework</a>
+      <a href="#studio">Handbook Studio</a>
+      <a href="#evaluation">Evaluation</a>
+      <a href="#materials">Paper</a>
+      <a href="https://autonomousgis-agsi.github.io/AGSI/" target="_blank" rel="noopener noreferrer">GIS Co-Scientist</a>
+      <a class="gibd-logo-link" href="https://giscience.psu.edu" target="_blank" rel="noopener noreferrer">
+        <img src="assets/gibd_logo.png" alt="GIBD at Penn State">
+      </a>
+    </nav>
+  </div>
+</header>
+<main id="main-content" tabindex="-1">
+  <div class="hero">
+    <div class="wrap">
+      <p class="eyebrow">Self-growing data retrieval in Autonomous GIS</p>
+      <h1>Handbook Studio</h1>
+      <p class="lede">A framework that lets GIS agents onboard geospatial data sources they have never used before. It learns how to retrieve data from a source, verifies that knowledge by running it, and keeps it as a reusable handbook.</p>
+      <div class="hero-actions">
+        <a class="button launch" href="https://www.gis-coscientist.online/handbook-studio" target="_blank" rel="noopener">Open Handbook Studio</a>
+        <a class="button" href="#framework">See how it works</a>
+      </div>
+    </div>
+  </div>
+  <div class="wrap layout">
+  <nav class="toc" aria-label="Table of contents">
+    <p>On this page</p>
+    <a href="#about">About the project</a>
+    <a href="#framework">Framework</a>
+    <a href="#studio">Handbook Studio</a>
+    <a href="#evaluation">Evaluation</a>
+    <a href="#materials">Paper and materials</a>
+    <a href="#source-code">Source code</a>
+  </nav>
+  <div class="content">
+
+  <section id="about">
+    <h2 class="section-title">About the project</h2>
+    <p class="section-intro">GIS agents can plan and run spatial analyses, but they still struggle to <strong>get the data</strong>. Geospatial data are spread across REST APIs, STAC catalogs, OGC services, file repositories and ArcGIS services. Each has its own endpoints, parameters, file naming and authentication. Knowing that a source has the right data is not the same as knowing how to retrieve it.</p>
+    <p class="section-intro">Until now, that operational knowledge had to be written and tested by hand for each source. This project automates it: given a source name or a documentation link, an LLM-based agent <strong>acquires</strong> the access details, <strong>writes a handbook</strong>, <strong>tests it by running real retrieval code</strong>, <strong>repairs it</strong> when retrieval fails, and <strong>stores it</strong> so any later task can reuse it.</p>
+  </section>
+
+  <section id="framework">
+    <h2 class="section-title">Framework</h2>
+    <p class="section-intro">Data source onboarding runs in five stages.</p>
+    <figure class="figure">
+      <img src="assets/framework.png" alt="Framework diagram with five stages: data source knowledge acquisition, knowledge synthesis, self-verification, execution-grounded refinement, and persistence and reuse" loading="lazy">
+      <figcaption>The geospatial data source onboarding framework.</figcaption>
+    </figure>
+    <ol class="stages">
+      <li><strong>Knowledge acquisition</strong><span>Confirms the source and its official documentation, then extracts the base URL, endpoints, authentication, parameters and formats.</span></li>
+      <li><strong>Knowledge synthesis</strong><span>Writes a candidate handbook: a brief description, technical instructions, an executable retrieval code example and supporting metadata.</span></li>
+      <li><strong>Self-verification</strong><span>Checks credentials, runs the code example and revises the handbook until it retrieves data.</span></li>
+      <li><strong>Execution-grounded refinement</strong><span>A data retrieval agent uses the handbook on a real task. If retrieval fails because of the handbook, the handbook is revised.</span></li>
+      <li><strong>Persistence and reuse</strong><span>Verified handbooks go into a handbook store, which autonomous GIS agents reuse for later tasks.</span></li>
+    </ol>
+
+    <h3 class="sub-title">Implementation workflow</h3>
+    <figure class="figure">
+      <img src="assets/workflow.png" alt="Implementation workflow: generation of a draft handbook, verification with a small sample, then refinement and reuse through the handbook library" loading="lazy">
+      <figcaption>Generation, verification, and refinement and reuse of a data source handbook.</figcaption>
+    </figure>
+  </section>
+
+  <section id="studio">
+    <h2 class="section-title">Handbook Studio</h2>
+    <div class="studio">
+      <div>
+        <p class="section-intro">Handbook Studio is the web interface for the framework. You can use it to onboard a new source and watch each step.</p>
+        <ol>
+          <li><strong>Setup:</strong> enter a data source name, a documentation URL, or both. Optionally, add a retrieval task and choose the service type and models.</li>
+          <li><strong>Generate &amp; retrieve:</strong> the handbook is drafted and verified, then used to run the retrieval task. You can inspect the retrieval code and the downloaded data.</li>
+          <li><strong>Session report:</strong> a summary of the attempts, refinements, time and tokens used. You can share it.</li>
+        </ol>
+        <a class="button launch" href="https://www.gis-coscientist.online/handbook-studio" target="_blank" rel="noopener">Open Handbook Studio</a>
+      </div>
+      <figure class="figure">
+        <img src="assets/studio-setup.jpg" alt="Handbook Studio setup screen with fields for the data source name, documentation URL, retrieval task, service type, and models" loading="lazy">
+        <figcaption>The Setup step in Handbook Studio.</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section id="evaluation">
+    <h2 class="section-title">Evaluation</h2>
+    <p class="section-intro">The framework was evaluated in three experiments.</p>
+    <div class="stats">
+      <div class="stat">
+        <span class="value">28.9% &rarr; 77.8%</span>
+        <span class="label">Verified completion on 45 retrieval tasks</span>
+        <span class="meta">13 tasks completed without a handbook and 35 with an automatically generated one. Completion improved for all five access mechanisms.</span>
+      </div>
+      <div class="stat">
+        <span class="value">13 of 15</span>
+        <span class="label">LLM-Find benchmark tasks</span>
+        <span class="meta">Retrieved successfully with automatically generated handbooks, compared with the manually authored handbooks of LLM-Find.</span>
+      </div>
+      <div class="stat">
+        <span class="value">5 of 5</span>
+        <span class="label">End-to-end spatial analyses</span>
+        <span class="meta">The required data were retrieved for all five autonomous analyses in GIS Co-Scientist. One case needed a user-initiated rerun.</span>
+      </div>
+    </div>
+
+    <h3 class="sub-title">Data sources evaluated</h3>
+    <p class="section-intro">The 45 retrieval tasks used three sources for each of five access mechanisms.</p>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th scope="col">Access mechanism</th><th scope="col">Data sources</th></tr></thead>
+        <tbody>
+          <tr><td>REST API</td><td>NASA FIRMS, OpenStreetMap Overpass API, CDC PLACES (Socrata)</td></tr>
+          <tr><td>STAC catalog</td><td>Element 84 Earth Search, Microsoft Planetary Computer, USGS Landsat Collection 2</td></tr>
+          <tr><td>OGC service</td><td>FEMA National Flood Hazard Layer, USGS National Hydrography Dataset, USGS National Map / 3DEP</td></tr>
+          <tr><td>HTTP file download</td><td>HydroSHEDS, Natural Earth, WorldPop</td></tr>
+          <tr><td>ArcGIS FeatureServer</td><td>NOAA Continually Updated Shoreline Product, USGS Quaternary Faults and Folds, USGS PAD-US</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <section id="materials">
+    <h2 class="section-title">Paper and materials</h2>
+    <p class="section-intro"><em>Toward Self-Growing Data Retrieval in Autonomous GIS: A Framework for Geospatial Data Source Onboarding.</em></p>
+    <div class="resources">
+      <div class="resource pending">
+        <span class="label">Paper</span>
+        <span class="meta">The link will be added when the paper is published.</span>
+      </div>
+      <a class="resource" href="https://www.gis-coscientist.online/handbook-studio" target="_blank" rel="noopener">
+        <span class="label">Handbook Studio</span>
+        <span class="meta">Web interface</span>
+      </a>
+      <a class="resource" href="https://autonomousgis-agsi.github.io/AGSI/" target="_blank" rel="noopener">
+        <span class="label">GIS Co-Scientist</span>
+        <span class="meta">The autonomous GIS system that reuses the handbooks</span>
+      </a>
+    </div>
+  </section>
+
+  <section id="source-code">
+    <h2 class="section-title">Source code</h2>
+    <ul class="source-list">
+      <li><a href="https://github.com/Teakinboyewa/GIS-co-scientist" target="_blank" rel="noopener">GIS Co-Scientist WebUI</a>: the main framework, including handbook generation and Handbook Studio.</li>
+      <li><a href="https://github.com/Teakinboyewa/GIS-co-scientist-catalog" target="_blank" rel="noopener">Data source catalog</a>: shared data source handbooks for the Data Retrieval mode.</li>
+    </ul>
+  </section>
+
+  </div></div>
+</main>
+<footer><div class="wrap site-footer">
+    <span>Handbook Studio &middot; Autonomous Geospatial Scientific Inquiry (AGSI)</span>
+    <span><a href="https://github.com/AutonomousGIS-AGSI/handbook-studio">View on GitHub</a></span>
+</div></footer>
+<script>
+  const tocLinks = [...document.querySelectorAll('.toc a')];
+  const tocTargets = tocLinks.map((a) => document.getElementById(a.hash.slice(1)));
+  const markToc = () => {
+    let current = 0;
+    tocTargets.forEach((el, i) => { if (el.getBoundingClientRect().top <= 60) current = i; });
+    if (window.innerHeight + window.scrollY >= document.documentElement.scrollHeight - 4) {
+      const clicked = tocLinks.findIndex((a) => a.hash === location.hash);
+      current = clicked >= current ? clicked : tocLinks.length - 1;
+    }
+    tocLinks.forEach((a, i) => a.classList.toggle('active', i === current));
+  };
+  addEventListener('scroll', markToc, { passive: true });
+  addEventListener('resize', markToc);
+  addEventListener('hashchange', markToc);
+  markToc();
+</script>
+</body>
+</html>
