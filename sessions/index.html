@@ -91,7 +91,7 @@
 
   // Featured cards
   document.getElementById('featured-list').innerHTML = sessions.filter((s) => s.featured).map((s) => `
-    <a class="case" href="../${encodeURIComponent(s.id)}/">
+    <a class="case" href="../${encodeURIComponent(s.id)}">
       <span class="num">${esc(mechLabel(s.mechanism))}</span>
       <h3>${esc(s.source)}</h3>
       <p>${esc(shorten(s.task, 150))}</p>
@@ -128,7 +128,7 @@
       `${list.length} session${list.length === 1 ? '' : 's'}`;
     rowsEl.innerHTML = list.map((s) => `
       <tr>
-        <td><a class="task-link" href="../${encodeURIComponent(s.id)}/">${esc(shorten(s.task, 160))}</a><span class="src">${esc(s.source)}</span></td>
+        <td><a class="task-link" href="../${encodeURIComponent(s.id)}">${esc(shorten(s.task, 160))}</a><span class="src">${esc(s.source)}</span></td>
         <td>${esc(mechLabel(s.mechanism))}</td>
         <td>${conditionBadge(s.condition)}</td>
         <td>${outcomeBadge(s.outcome)}</td>

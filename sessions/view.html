@@ -6,7 +6,7 @@
 <script>
   // Sessions now open in the Handbook Studio snapshot; keep old links working.
   var id = new URLSearchParams(location.search).get('id') || '';
-  location.replace(/^[0-9a-f-]{36}$/.test(id) ? '../' + id + '/' : 'index.html');
+  location.replace(/^[0-9a-f-]{36}$/.test(id) ? '../' + id : 'index.html');
 </script>
 </head>
 <body>

@@ -1,43 +1,60 @@
-"""Give every session the same address as on the live site: <site>/<session id>.
+"""Let every session open at the same address as on the live site: <site>/<session id>.
 
     python tools/make_session_pages.py
 
-Writes <id>/index.html for each session in sessions/data/: a copy of the
-Studio snapshot page (sessions/studio/index.html) with the session id fixed
-and a <base> pointing at sessions/studio/, so it loads the same scripts,
-data and previews without copying them. Run after build_studio_snapshot.py.
+GitHub Pages serves 404.html for any path that has no file, without changing
+the address. This writes 404.html as a copy of the Studio snapshot page
+(sessions/studio/index.html) that takes the session id from the address and
+points <base> at sessions/studio/, so it loads the same scripts, data and
+previews. Any other unknown address goes to the project page.
+Run after build_studio_snapshot.py.
 """
 from __future__ import annotations
 
 import re
+import shutil
 from pathlib import Path
 
 SITE = Path(__file__).resolve().parent.parent
 STUDIO = SITE / "sessions" / "studio" / "index.html"
 ID_RE = re.compile(r"^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$")
 
+# Runs first in <head>: find the session id in the address and set <base> to the
+# snapshot folder, relative to the site root (the part of the path before the id).
+HEAD = r"""<head>
+    <script>
+    (function () {
+        var parts = location.pathname.split('/');
+        var i = -1;
+        for (var k = 0; k < parts.length; k++) {
+            if (/^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/.test(parts[k])) { i = k; break; }
+        }
+        if (i < 0) {
+            // Not a session address: go to the project page.
+            var root = location.hostname.endsWith('github.io') ? '/' + (parts[1] || '') + '/' : '/';
+            location.replace(root.replace(/\/+$/, '/'));
+            return;
+        }
+        window.__SNAPSHOT_ID__ = parts[i];
+        document.write('<base href="' + parts.slice(0, i).join('/') + '/sessions/studio/">');
+    })();
+    </script>
+"""
+
 
 def main() -> None:
     page = STUDIO.read_text(encoding="utf-8")
-    ids = sorted(p.stem for p in (SITE / "sessions" / "data").glob("*.json") if ID_RE.match(p.stem))
+    if "<head>" not in page:
+        raise SystemExit("sessions/studio/index.html has no <head> tag")
+    (SITE / "404.html").write_text(page.replace("<head>", HEAD, 1), encoding="utf-8")
 
-    # Remove pages for sessions that are no longer published.
+    # Earlier versions wrote one <id>/ folder per session; remove them.
+    removed = 0
     for folder in SITE.iterdir():
-        if folder.is_dir() and ID_RE.match(folder.name) and folder.name not in ids:
-            for f in folder.iterdir():
-                f.unlink()
-            folder.rmdir()
-
-    for sid in ids:
-        head = (f'<head>\n    <base href="../sessions/studio/">\n'
-                f'    <script>window.__SNAPSHOT_ID__ = "{sid}";</script>')
-        html = page.replace("<head>", head, 1)
-        if html == page:
-            raise SystemExit("sessions/studio/index.html has no <head> tag")
-        out = SITE / sid / "index.html"
-        out.parent.mkdir(exist_ok=True)
-        out.write_text(html, encoding="utf-8")
-    print(f"{len(ids)} session pages")
+        if folder.is_dir() and ID_RE.match(folder.name):
+            shutil.rmtree(folder)
+            removed += 1
+    print(f"wrote 404.html; removed {removed} session folders")
 
 
 if __name__ == "__main__":

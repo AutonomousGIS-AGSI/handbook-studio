@@ -1,8 +1,24 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <base href="../sessions/studio/">
-    <script>window.__SNAPSHOT_ID__ = "91887167-a769-4f30-9c2b-6d802e580931";</script>
+    <script>
+    (function () {
+        var parts = location.pathname.split('/');
+        var i = -1;
+        for (var k = 0; k < parts.length; k++) {
+            if (/^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/.test(parts[k])) { i = k; break; }
+        }
+        if (i < 0) {
+            // Not a session address: go to the project page.
+            var root = location.hostname.endsWith('github.io') ? '/' + (parts[1] || '') + '/' : '/';
+            location.replace(root.replace(/\/+$/, '/'));
+            return;
+        }
+        window.__SNAPSHOT_ID__ = parts[i];
+        document.write('<base href="' + parts.slice(0, i).join('/') + '/sessions/studio/">');
+    })();
+    </script>
+
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>GIS Co-Scientist</title>
