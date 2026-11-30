@@ -5,7 +5,8 @@
 // Anything that would change data is refused: this is a read-only snapshot.
 (function () {
     var params = new URLSearchParams(location.search);
-    window.__SNAPSHOT_ID__ = params.get('id') || '';
+    // A session's own page (<site>/<id>/) sets the id; the shared page reads ?id=.
+    window.__SNAPSHOT_ID__ = window.__SNAPSHOT_ID__ || params.get('id') || '';
 
     var nativeFetch = window.fetch.bind(window);
     var manifests = {};
