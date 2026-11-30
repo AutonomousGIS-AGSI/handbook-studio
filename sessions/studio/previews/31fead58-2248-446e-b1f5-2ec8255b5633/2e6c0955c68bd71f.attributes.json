@@ -1,0 +1,1 @@
+{"columns":["name","utm_epsg"],"kind":"table","name":"aoi_5km_square.geojson","returned_rows":1,"rows":[{"name":"Everglades NP 5kmx5km AOI","utm_epsg":32617}],"success":true,"total_rows":1}

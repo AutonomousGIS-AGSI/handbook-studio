@@ -8,4 +8,4 @@ Project page for *Toward Self-Growing Data Retrieval in Autonomous GIS: A Framew
 
 ## Retrieval sessions
 
-`sessions/` holds the full record of the 87 evaluation sessions (with and without a handbook), viewable at `sessions/index.html`. The data is built from Handbook Studio session records with `tools/build_sessions.py`, which shortens local paths and refuses to write anything that looks like a credential.
+`sessions/` holds the full record of the 87 evaluation sessions (with and without a handbook), listed at `sessions/index.html`. Each session opens in `sessions/studio/`, a read-only snapshot of the real Handbook Studio interface: `snapshot-shim.js` answers its server requests from `sessions/data/` (built by `tools/build_sessions.py`) and `sessions/studio/previews/` (built by `tools/build_studio_snapshot.py`, which runs the app's own output-preview code over the saved outputs). Both scripts remove credentials and local paths before writing.

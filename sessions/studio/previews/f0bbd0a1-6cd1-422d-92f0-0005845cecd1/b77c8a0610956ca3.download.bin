@@ -1,0 +1,13 @@
+source=USGS The National Map 3DEP Elevation (WCS)
+base_url=https://elevation.nationalmap.gov/arcgis/services/3DEPElevation/ImageServer/WCSServer
+place_geocoded=Downtown Denver, Denver, Colorado, USA
+center_lonlat=-104.997109,39.7510431
+requested_crs=EPSG:3857
+requested_bbox_3857=minx:-11688724.708645841, miny:4829330.219852344, maxx:-11687724.708645841, maxy:4830330.219852344
+requested_box_size_m=1000.0
+coverageId=DEP3Elevation
+format=image/tiff
+target_pixel_size_m=10.0  # approx 1/3 arc-second
+SCALESIZE=100x100
+output_geotiff=~/Library/Application Support/gis-co-scientist/outputs/71fd3c133784/f0bbd0a1-6cd/test_a8474c9b/usgs_3dep_dem_1over3arcsec_denver_downtown_1km.tif
+response_content_type=multipart/related; boundary="wcs";start="GML-Part";type="text/xml"

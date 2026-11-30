@@ -1,0 +1,34 @@
+{
+  "created_utc": "2026-09-02T08:24:52Z",
+  "place_geocoded": "Adirondack Park, New York, USA",
+  "bbox_epsg4326": {
+    "minx": -75.3196786,
+    "miny": 43.0523648,
+    "maxx": -73.2933822,
+    "maxy": 44.877909
+  },
+  "source": {
+    "provider": "USGS The National Map",
+    "dataset": "National Hydrography Dataset (NHD)",
+    "service_type": "ArcGIS REST MapServer",
+    "mapserver_url": "https://hydro.nationalmap.gov/arcgis/rest/services/nhd/MapServer",
+    "layer_url": "https://hydro.nationalmap.gov/arcgis/rest/services/nhd/MapServer/12",
+    "layer_name": "Waterbody - Large Scale",
+    "layer_id": 12,
+    "object_id_field": "OBJECTID",
+    "supports_pagination": true,
+    "max_record_count": 2000,
+    "query_spatial_relation": "esriSpatialRelIntersects",
+    "out_sr": 4326
+  },
+  "download": {
+    "requested_feature_class": "NHDWaterbody",
+    "feature_count_reported_by_server": 15507,
+    "feature_count_downloaded": 15507
+  },
+  "outputs": {
+    "geopackage": "~\\AppData\\Local\\gis-co-scientist\\outputs\\71fd3c133784\\d4a4be24-9f6\\test_a1ab2130\\nhd_waterbody_adirondacks.gpkg",
+    "geopackage_layer": "NHDWaterbody",
+    "geojson": "~\\AppData\\Local\\gis-co-scientist\\outputs\\71fd3c133784\\d4a4be24-9f6\\test_a1ab2130\\nhd_waterbody_adirondacks.geojson"
+  }
+}

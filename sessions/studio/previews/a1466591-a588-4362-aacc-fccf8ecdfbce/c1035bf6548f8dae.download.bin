@@ -1,0 +1,47 @@
+{
+  "title": "Public libraries within Austin, Texas administrative boundary (OpenStreetMap / Overpass)",
+  "created_utc": "2026-09-01T19:58:23.454469+00:00",
+  "place_query": "Austin, Texas, USA",
+  "boundary_source": "OSM Nominatim via OSMnx geocode_to_gdf",
+  "boundary_osm_type": "relation",
+  "boundary_osm_id": 113314,
+  "overpass_endpoint_requested": "https://overpass-api.de/api/interpreter",
+  "overpass_endpoint_used": "https://overpass-api.de/api/interpreter",
+  "overpass_area_id": 3600113314,
+  "overpass_query": "[out:json][timeout:600];\narea(3600113314)->.searchArea;\n(\n  node[\"amenity\"=\"library\"](area.searchArea);\n  way[\"amenity\"=\"library\"](area.searchArea);\n  relation[\"amenity\"=\"library\"](area.searchArea);\n);\nout center tags;",
+  "crs": "EPSG:4326",
+  "counts": {
+    "libraries_all": 33,
+    "libraries_public_filtered": 33,
+    "boundary_features": 1
+  },
+  "public_filter_rule": {
+    "kept_if_access_is_missing_or_not_in": [
+      "customer",
+      "customers",
+      "members",
+      "military",
+      "no",
+      "official",
+      "permit",
+      "private",
+      "restricted"
+    ],
+    "note": "OSM amenity=library is generally public; this filter only removes features explicitly tagged as non-public via access=*."
+  },
+  "boundary_bbox_wgs84": {
+    "min_lon": -97.9367663,
+    "min_lat": 30.0985133,
+    "max_lon": -97.5605288,
+    "max_lat": 30.5166255
+  },
+  "outputs": {
+    "geopackage": "~\\AppData\\Local\\gis-co-scientist\\outputs\\71fd3c133784\\a1466591-a58\\test_1559f210\\austin_tx_public_libraries_osm.gpkg",
+    "geojson_public": "~\\AppData\\Local\\gis-co-scientist\\outputs\\71fd3c133784\\a1466591-a58\\test_1559f210\\austin_tx_public_libraries_osm.geojson",
+    "gpkg_layers": [
+      "austin_boundary",
+      "libraries_all",
+      "libraries_public"
+    ]
+  }
+}

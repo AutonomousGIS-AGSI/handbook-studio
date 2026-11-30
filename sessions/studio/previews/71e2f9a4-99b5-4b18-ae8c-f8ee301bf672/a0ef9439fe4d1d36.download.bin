@@ -1,0 +1,24 @@
+{
+  "stac_api": "https://earth-search.aws.element84.com/v1",
+  "collection": "sentinel-2-l2a",
+  "query": {
+    "datetime": "2026-01-01T00:00:00Z/2026-12-31T23:59:59Z",
+    "eo:cloud_cover": {
+      "lt": 5.0
+    },
+    "intersects_source": "OSMnx geocode_to_gdf (Nominatim) for 'Chesapeake Bay, USA'"
+  },
+  "matches_count": 88,
+  "least_cloudy": {
+    "id": "S2C_18SUH_20260228_0_L2A",
+    "datetime": "2026-02-28T16:02:30.742000Z",
+    "eo:cloud_cover": 0.000135,
+    "visual_href": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/18/S/UH/2026/2/S2C_18SUH_20260228_0_L2A/TCI.tif"
+  },
+  "outputs": {
+    "matches_geojson": "~\\AppData\\Local\\gis-co-scientist\\outputs\\71fd3c133784\\71e2f9a4-99b\\test_c46c5b65\\earth_search_s2l2a_chesapeake_2026_cloudlt5_matches.geojson",
+    "subset_geotiff": "~\\AppData\\Local\\gis-co-scientist\\outputs\\71fd3c133784\\71e2f9a4-99b\\test_c46c5b65\\S2C_18SUH_20260228_0_L2A_visual_subset.tif",
+    "subset_cog_geotiff_if_created": null
+  },
+  "created_utc": "2026-09-01T22:09:16.957208+00:00"
+}

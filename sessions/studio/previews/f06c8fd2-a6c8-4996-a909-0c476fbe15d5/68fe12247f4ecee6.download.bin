@@ -1,0 +1,61 @@
+{
+  "source": "Microsoft Planetary Computer STAC API",
+  "collection_id": "sentinel-2-l2a",
+  "search": {
+    "datetime": "2026-07-01T00:00:00Z/2026-07-15T23:59:59Z",
+    "cloud_filter": {
+      "eo:cloud_cover": {
+        "lt": 10
+      }
+    },
+    "aoi_5km_square_center_lonlat": [
+      -80.88243813185564,
+      25.371978208917565
+    ],
+    "aoi_geojson": {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -80.85761468768652,
+            25.349379701311996
+          ],
+          [
+            -80.85756175521657,
+            25.394532752893806
+          ],
+          [
+            -80.90727081234867,
+            25.39457249181199
+          ],
+          [
+            -80.90730527217082,
+            25.349419359748286
+          ],
+          [
+            -80.85761468768652,
+            25.349379701311996
+          ]
+        ]
+      ]
+    }
+  },
+  "matches_returned_max_5": [
+    {
+      "id": "S2B_MSIL2A_20260713T160509_R054_T17RMJ_20260713T193142",
+      "datetime": "2026-07-13T16:05:09.024000Z",
+      "eo:cloud_cover": 9.076248
+    }
+  ],
+  "chosen_least_cloudy": {
+    "id": "S2B_MSIL2A_20260713T160509_R054_T17RMJ_20260713T193142",
+    "datetime": "2026-07-13T16:05:09.024000Z",
+    "eo:cloud_cover": 9.076248,
+    "downloaded_asset": "visual",
+    "subset_pixels": [
+      512,
+      512
+    ],
+    "output_geotiff": "~\\AppData\\Local\\gis-co-scientist\\outputs\\71fd3c133784\\f06c8fd2-a6c\\test_007f9a22\\sentinel2_S2B_MSIL2A_20260713T160509_R054_T17RMJ_20260713T193142_VISUAL_512x512.tif"
+  }
+}

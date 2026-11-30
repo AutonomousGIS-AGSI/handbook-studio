@@ -1,0 +1,85 @@
+{
+  "source": "WorldPop Global2 (R2025A v1) static hosting",
+  "product": "Under-18 population (constrained) - derived from age bins",
+  "country_name": "Democratic Republic of the Congo",
+  "iso3": "COD",
+  "year": 2025,
+  "requested_resolution": "1 km",
+  "resolved_resolution_directory": "1km_ua",
+  "resolved_product_directory": "constrained",
+  "derived_output_file": "~\\AppData\\Local\\gis-co-scientist\\outputs\\71fd3c133784\\d9d21ae4-b9b\\test_9199f1be\\cod_t_under_18_2025_CN_1km_ua_R2025A_v1_derived.tif",
+  "derivation": {
+    "formula": "Under18 = age00 + age01 + age05 + age10 + (3/5)*age15",
+    "note": "age15 is 15-19 bin; (3/5) approximates ages 15-17 assuming uniform distribution within bin.",
+    "fraction_15_19_to_15_17": 0.6
+  },
+  "inputs_downloaded": {
+    "00": {
+      "filename": "cod_t_00_2025_CN_1km_R2025A_UA_v1.tif",
+      "url": "https://worldpop-public-data.soton.ac.uk/GIS/AgeSex_structures/Global_2015_2030/R2025A/2025/COD/v1/1km_ua/constrained/cod_t_00_2025_CN_1km_R2025A_UA_v1.tif",
+      "output_file": "~\\AppData\\Local\\gis-co-scientist\\outputs\\71fd3c133784\\d9d21ae4-b9b\\test_9199f1be\\cod_t_00_2025_CN_1km_R2025A_UA_v1.tif",
+      "downloaded_bytes": 4122684,
+      "content_length": 4122684
+    },
+    "01": {
+      "filename": "cod_t_01_2025_CN_1km_R2025A_UA_v1.tif",
+      "url": "https://worldpop-public-data.soton.ac.uk/GIS/AgeSex_structures/Global_2015_2030/R2025A/2025/COD/v1/1km_ua/constrained/cod_t_01_2025_CN_1km_R2025A_UA_v1.tif",
+      "output_file": "~\\AppData\\Local\\gis-co-scientist\\outputs\\71fd3c133784\\d9d21ae4-b9b\\test_9199f1be\\cod_t_01_2025_CN_1km_R2025A_UA_v1.tif",
+      "downloaded_bytes": 4122371,
+      "content_length": 4122371
+    },
+    "05": {
+      "filename": "cod_t_05_2025_CN_1km_R2025A_UA_v1.tif",
+      "url": "https://worldpop-public-data.soton.ac.uk/GIS/AgeSex_structures/Global_2015_2030/R2025A/2025/COD/v1/1km_ua/constrained/cod_t_05_2025_CN_1km_R2025A_UA_v1.tif",
+      "output_file": "~\\AppData\\Local\\gis-co-scientist\\outputs\\71fd3c133784\\d9d21ae4-b9b\\test_9199f1be\\cod_t_05_2025_CN_1km_R2025A_UA_v1.tif",
+      "downloaded_bytes": 4122738,
+      "content_length": 4122738
+    },
+    "10": {
+      "filename": "cod_t_10_2025_CN_1km_R2025A_UA_v1.tif",
+      "url": "https://worldpop-public-data.soton.ac.uk/GIS/AgeSex_structures/Global_2015_2030/R2025A/2025/COD/v1/1km_ua/constrained/cod_t_10_2025_CN_1km_R2025A_UA_v1.tif",
+      "output_file": "~\\AppData\\Local\\gis-co-scientist\\outputs\\71fd3c133784\\d9d21ae4-b9b\\test_9199f1be\\cod_t_10_2025_CN_1km_R2025A_UA_v1.tif",
+      "downloaded_bytes": 4120763,
+      "content_length": 4120763
+    },
+    "15": {
+      "filename": "cod_t_15_2025_CN_1km_R2025A_UA_v1.tif",
+      "url": "https://worldpop-public-data.soton.ac.uk/GIS/AgeSex_structures/Global_2015_2030/R2025A/2025/COD/v1/1km_ua/constrained/cod_t_15_2025_CN_1km_R2025A_UA_v1.tif",
+      "output_file": "~\\AppData\\Local\\gis-co-scientist\\outputs\\71fd3c133784\\d9d21ae4-b9b\\test_9199f1be\\cod_t_15_2025_CN_1km_R2025A_UA_v1.tif",
+      "downloaded_bytes": 4121236,
+      "content_length": 4121236
+    }
+  },
+  "nodata_warning": null,
+  "raster_info": {
+    "driver": "GTiff",
+    "width": 2294,
+    "height": 2262,
+    "count": 1,
+    "dtype": "float32",
+    "crs": "EPSG:4326",
+    "transform": [
+      0.0083333333,
+      0.0,
+      12.199999231200026,
+      0.0,
+      -0.0083333333,
+      5.3916669811,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "res": [
+      0.0083333333,
+      0.0083333333
+    ],
+    "nodata": -99999.0,
+    "bounds": [
+      12.199999231200026,
+      -13.458332943500002,
+      31.31666582140003,
+      5.3916669811
+    ]
+  },
+  "download_timestamp_utc": "2026-09-03T12:08:39Z"
+}

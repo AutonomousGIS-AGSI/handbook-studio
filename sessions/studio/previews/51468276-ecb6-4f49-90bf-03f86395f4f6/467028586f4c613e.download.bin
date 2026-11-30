@@ -1,0 +1,77 @@
+{
+  "base_url": "https://landsatlook.usgs.gov/stac-server",
+  "collection_id": "landsat-c2l2-sr",
+  "selected_item_id": "LC09_L2SP_043033_20260726_20260727_02_T1_SR",
+  "selected_item_properties": {
+    "datetime": "2026-07-26T18:39:14.944672Z",
+    "eo:cloud_cover": 0.04,
+    "view:sun_azimuth": 129.6128738,
+    "view:sun_elevation": 62.70200415,
+    "platform": "LANDSAT_9",
+    "instruments": [
+      "OLI",
+      "TIRS"
+    ],
+    "view:off_nadir": 0,
+    "landsat:cloud_cover_land": 0.04,
+    "landsat:wrs_type": "2",
+    "landsat:wrs_path": "043",
+    "landsat:wrs_row": "033",
+    "landsat:scene_id": "LC90430332026207LGN00",
+    "landsat:collection_category": "T1",
+    "landsat:collection_number": "02",
+    "landsat:correction": "L2SP",
+    "accuracy:geometric_x_bias": 0,
+    "accuracy:geometric_y_bias": 0,
+    "accuracy:geometric_x_stddev": 2.836,
+    "accuracy:geometric_y_stddev": 3.07,
+    "accuracy:geometric_rmse": 4.18,
+    "proj:epsg": 32610,
+    "proj:shape": [
+      7701,
+      7581
+    ],
+    "proj:transform": [
+      30,
+      0,
+      632985,
+      0,
+      -30,
+      4425015
+    ],
+    "card4l:specification": "SR",
+    "card4l:specification_version": "5.0",
+    "created": "2026-07-27T12:46:22.262Z",
+    "updated": "2026-07-27T12:46:22.262Z"
+  },
+  "center_lonlat": [
+    -119.9780188,
+    38.9319293
+  ],
+  "geocode": {
+    "method": "osmnx.geocode",
+    "place": "South Lake Tahoe, California, USA"
+  },
+  "datetime_range": "2026-07-01T00:00:00Z/2026-08-01T00:00:00Z",
+  "cloud_cover_filter_lt": 30,
+  "output_directory": "~/Library/Application Support/gis-co-scientist/outputs/71fd3c133784/51468276-ecb/test_9b112592",
+  "fallback_asset_key": "reduced_resolution_browse",
+  "fallback_asset_href": "https://landsatlook.usgs.gov/data/collection02/level-2/standard/oli-tirs/2026/043/033/LC09_L2SP_043033_20260726_20260727_02_T1/LC09_L2SP_043033_20260726_20260727_02_T1_thumb_large.jpeg",
+  "fallback_asset_final_url": "https://landsatlook.usgs.gov/data/collection02/level-2/standard/oli-tirs/2026/043/033/LC09_L2SP_043033_20260726_20260727_02_T1/LC09_L2SP_043033_20260726_20260727_02_T1_thumb_large.jpeg",
+  "fallback_asset_content_type": "image/jpeg",
+  "chosen_rgb_asset_keys": [
+    "red",
+    "green",
+    "blue"
+  ],
+  "used_asset_hrefs": [],
+  "used_resolved_asset_urls": [],
+  "read_windows": [],
+  "subset_half_size_m": 6000,
+  "subset_out_max_px": 1024,
+  "outputs": [
+    "~/Library/Application Support/gis-co-scientist/outputs/71fd3c133784/51468276-ecb/test_9b112592/landsatlook_selected_item.json",
+    "~/Library/Application Support/gis-co-scientist/outputs/71fd3c133784/51468276-ecb/test_9b112592/landsatlook_search_response_fc.json",
+    "~/Library/Application Support/gis-co-scientist/outputs/71fd3c133784/51468276-ecb/test_9b112592/landsatlook_reduced_resolution_browse_south_lake_tahoe_2026-07.jpg"
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "created_utc": "2026-08-27T17:22:38Z",
+  "source": "VIIRS_SNPP_SP",
+  "product_type": "archived_non_nrt (SP)",
+  "api_base_url": "https://firms.modaps.eosdis.nasa.gov",
+  "endpoint": "/api/area/csv/{MAP_KEY}/{SOURCE}/{AREA_COORDINATES}/{DAY_RANGE}/{DATE}",
+  "map_key_in_url_path": true,
+  "place_boundary": "Sonoma County, California, USA",
+  "boundary_provider": "OpenStreetMap Nominatim via osmnx.geocode_to_gdf",
+  "bbox_wsen": {
+    "west": -123.632497,
+    "south": 38.0695272,
+    "east": -122.3496966,
+    "north": 38.8526549
+  },
+  "area_coordinates_param": "-123.632497,38.0695272,-122.3496966,38.8526549",
+  "date_range": {
+    "start": "2020-01-01",
+    "end": "2026-08-27"
+  },
+  "day_range_per_request_max": 5,
+  "estimated_requests": 487,
+  "attempted_requests": 487,
+  "skipped_windows": [],
+  "outputs": {
+    "availability_csv": "~/Library/Application Support/gis-co-scientist/outputs/71fd3c133784/c6048ffe-178/test_d3163632/firms_data_availability_VIIRS_SNPP_SP.csv",
+    "raw_requests_dir": "~/Library/Application Support/gis-co-scientist/outputs/71fd3c133784/c6048ffe-178/test_d3163632/raw_firms_area_csv",
+    "bbox_consolidated_csv": "~/Library/Application Support/gis-co-scientist/outputs/71fd3c133784/c6048ffe-178/test_d3163632/VIIRS_SNPP_SP_sonoma_bbox_2020_2026.csv",
+    "sonoma_filtered_csv": "~/Library/Application Support/gis-co-scientist/outputs/71fd3c133784/c6048ffe-178/test_d3163632/VIIRS_SNPP_SP_sonoma_county_2020_2026.csv",
+    "sonoma_filtered_gpkg": {
+      "path": "~/Library/Application Support/gis-co-scientist/outputs/71fd3c133784/c6048ffe-178/test_d3163632/VIIRS_SNPP_SP_sonoma_county_2020_2026.gpkg",
+      "layer": "viirs_fires",
+      "crs": "EPSG:4326"
+    }
+  },
+  "row_counts": {
+    "bbox_rows_after_parse": 7711,
+    "within_sonoma_rows": 3229
+  }
+}

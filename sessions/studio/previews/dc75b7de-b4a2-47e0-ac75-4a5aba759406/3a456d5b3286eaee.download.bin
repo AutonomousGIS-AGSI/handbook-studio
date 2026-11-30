@@ -1,0 +1,28 @@
+{
+  "source": "Natural Earth",
+  "dataset": "1:110m Populated Places (cultural)",
+  "source_url": "https://naciscdn.org/naturalearth/110m/cultural/ne_110m_populated_places.zip",
+  "downloaded_zip": "~\\AppData\\Local\\gis-co-scientist\\outputs\\71fd3c133784\\dc75b7de-b4a\\test_305e64b7\\ne_110m_populated_places.zip",
+  "extracted_to": "~\\AppData\\Local\\gis-co-scientist\\outputs\\71fd3c133784\\dc75b7de-b4a\\test_305e64b7\\ne_110m_populated_places_extracted",
+  "opened_layer": "~\\AppData\\Local\\gis-co-scientist\\outputs\\71fd3c133784\\dc75b7de-b4a\\test_305e64b7\\ne_110m_populated_places_extracted\\ne_110m_populated_places.shp",
+  "global_feature_count": 243,
+  "japan_filter": {
+    "target": "Japan",
+    "field_used": "ADM0NAME",
+    "matched_feature_count": 3
+  },
+  "outputs": {
+    "japan_gpkg": "~\\AppData\\Local\\gis-co-scientist\\outputs\\71fd3c133784\\dc75b7de-b4a\\test_305e64b7\\ne_110m_populated_places_japan.gpkg",
+    "japan_gpkg_layer": "populated_places_japan_110m",
+    "japan_geojson": "~\\AppData\\Local\\gis-co-scientist\\outputs\\71fd3c133784\\dc75b7de-b4a\\test_305e64b7\\ne_110m_populated_places_japan.geojson"
+  },
+  "extracted_files": [
+    "ne_110m_populated_places.cpg",
+    "ne_110m_populated_places.dbf",
+    "ne_110m_populated_places.prj",
+    "ne_110m_populated_places.README.html",
+    "ne_110m_populated_places.shp",
+    "ne_110m_populated_places.shx",
+    "ne_110m_populated_places.VERSION.txt"
+  ]
+}

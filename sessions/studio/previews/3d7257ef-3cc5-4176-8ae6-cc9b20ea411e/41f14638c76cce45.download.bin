@@ -1,0 +1,2 @@
+year,locationid,locationname,stateabbr,measureid,datavaluetypeid,data_value_type,data_value,totalpopulation,geolocation,places_release_year,places_dataset_id,places_dataset_title
+2020,12086,Miami-Dade,FL,STROKE,CrdPrv,Crude prevalence,3.4,2707303,POINT (-80.5037495 25.6160085),2022,duw2-7jbt,"PLACES: Local Data for Better Health, County Data 2022 release"

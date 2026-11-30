@@ -1,0 +1,14 @@
+{
+  "stac_api": "https://earth-search.aws.element84.com/v1",
+  "collection": "sentinel-2-l2a",
+  "item_id": "S2B_53MLM_20240709_0_L2A",
+  "asset_key": "scl",
+  "asset_href": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/53/M/LM/2024/7/S2B_53MLM_20240709_0_L2A/SCL.tif",
+  "output_geotiff": "~\\AppData\\Local\\gis-co-scientist\\outputs\\71fd3c133784\\c41642d4-8e1\\test_b2677387\\S2B_53MLM_20240709_0_L2A_SCL_center_512x512.tif",
+  "window_pixels": {
+    "col_off": 2489,
+    "row_off": 2489,
+    "width": 512,
+    "height": 512
+  }
+}

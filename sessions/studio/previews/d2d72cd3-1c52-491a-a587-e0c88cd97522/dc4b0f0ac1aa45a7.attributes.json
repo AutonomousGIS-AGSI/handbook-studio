@@ -1,0 +1,1 @@
+{"columns":["data_id","min_date","max_date"],"kind":"table","name":"firms_data_availability_VIIRS_SNPP_NRT.csv","returned_rows":1,"rows":[{"data_id":"VIIRS_SNPP_NRT","max_date":"2026-08-27","min_date":"2026-04-28"}],"success":true,"total_rows":1}

@@ -1,0 +1,23 @@
+{
+  "task": "NOAA CUSP shoreline feature count in Cape Cod bbox",
+  "timestamp_utc": "2026-09-02T17:49:31Z",
+  "bbox_epsg": 4326,
+  "bbox": {
+    "xmin": -70.6879807,
+    "ymin": 41.514967,
+    "xmax": -69.9289978,
+    "ymax": 42.08253
+  },
+  "bbox_source": "osmnx.geocode_to_gdf",
+  "selected_feature_server": "https://gis.ngdc.noaa.gov/arcgis/rest/services/web_mercator/multibeam_dynamic/FeatureServer",
+  "selected_layer": {
+    "id": 0,
+    "name": "Multibeam Bathymetric Surveys",
+    "url": "https://gis.ngdc.noaa.gov/arcgis/rest/services/web_mercator/multibeam_dynamic/FeatureServer/0",
+    "geometry_type": "esriGeometryPolyline"
+  },
+  "query_url": "https://gis.ngdc.noaa.gov/arcgis/rest/services/web_mercator/multibeam_dynamic/FeatureServer/0/query?f=pjson&where=1%3D1&returnCountOnly=true&geometry=-70.6879807%2C41.514967%2C-69.9289978%2C42.08253&geometryType=esriGeometryEnvelope&inSR=4326&spatialRel=esriSpatialRelIntersects",
+  "count_result": {
+    "count": 26
+  }
+}

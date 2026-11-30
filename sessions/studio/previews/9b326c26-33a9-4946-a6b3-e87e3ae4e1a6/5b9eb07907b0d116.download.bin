@@ -1,0 +1,28 @@
+{
+  "source": "FEMA NFHL MapServer",
+  "base_url": "https://hazards.fema.gov/arcgis/rest/services/public/NFHL/MapServer",
+  "layer_id": 16,
+  "layer_name": "Base Flood Elevations",
+  "layer_geometry_type": "esriGeometryPolyline",
+  "query_spatial_filter": {
+    "type": "envelope",
+    "xmin": -121.56012,
+    "ymin": 38.437714,
+    "xmax": -121.36274,
+    "ymax": 38.685506,
+    "inSR": 4326,
+    "spatialRel": "esriSpatialRelIntersects"
+  },
+  "place_geocoded": "Sacramento, California, USA",
+  "page_size": 1000,
+  "estimated_count": 506,
+  "downloaded_feature_count_raw": 506,
+  "downloaded_feature_count_deduped": 506,
+  "object_id_field": "OBJECTID",
+  "timestamp_utc": "2026-09-03T01:59:32.301804+00:00",
+  "outputs": {
+    "combined_geojson": "nfhl_bfe_points_sacramento_combined.geojson",
+    "service_metadata": "nfhl_mapserver_metadata.pjson",
+    "layer_metadata": "nfhl_layer_16_metadata.pjson"
+  }
+}

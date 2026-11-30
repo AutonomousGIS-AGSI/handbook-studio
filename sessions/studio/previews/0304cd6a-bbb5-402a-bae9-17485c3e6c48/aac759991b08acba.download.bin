@@ -1,0 +1,59 @@
+{
+  "downloaded_at_utc": "2026-09-03T14:41:02.505717+00:00",
+  "place": "Virginia Beach, Virginia, USA",
+  "center_lon": -76.02895809206044,
+  "center_lat": 36.76574516591673,
+  "half_size_m": 50000.0,
+  "aoi_bbox_epsg4326": {
+    "xmin": -76.58963909720681,
+    "ymin": 36.316589578421215,
+    "xmax": -75.46827708691406,
+    "ymax": 37.21490075341224
+  },
+  "base_url": "https://services.arcgis.com/rD2ylXRs80UroD90/ArcGIS/rest/services/NOAA_Coastal_Shoreline/FeatureServer/0",
+  "query_url": "https://services.arcgis.com/rD2ylXRs80UroD90/ArcGIS/rest/services/NOAA_Coastal_Shoreline/FeatureServer/0/query",
+  "where": "1=1",
+  "requested_outFields": "OBJECTID,SOURCE_ID,SRC_DATE,VER_DATE",
+  "output_property_fields": [
+    "SOURCE_ID",
+    "SRC_DATE",
+    "VER_DATE"
+  ],
+  "chosen_aoi_label": "FALLBACK: layer full extent (client-side AOI filter)",
+  "chosen_geometry_envelope_json": {
+    "xmin": 5929500.165631473,
+    "ymin": 2360841.5030320585,
+    "xmax": 6012984.853648633,
+    "ymax": 2584676.0018844754,
+    "spatialReference": {
+      "wkid": 6416
+    }
+  },
+  "inSR": 6416,
+  "outSR": 4326,
+  "page_size": 2000,
+  "tiles": 1,
+  "layer_extent_wkid": 6416,
+  "maxRecordCount": 2000,
+  "control_full_extent_count": 1901,
+  "aoi_counts_tried": [
+    {
+      "label": "Virginia Beach bbox EPSG:4326",
+      "inSR": 4326,
+      "count": 0
+    },
+    {
+      "label": "Virginia Beach bbox EPSG:4269",
+      "inSR": 4269,
+      "count": 0
+    },
+    {
+      "label": "Virginia Beach bbox reprojected to layer wkid=6416",
+      "inSR": 6416,
+      "count": 0
+    }
+  ],
+  "used_full_extent_fallback": true,
+  "client_side_aoi_filter_applied": true,
+  "features_written": 0
+}

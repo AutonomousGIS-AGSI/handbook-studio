@@ -1,0 +1,2 @@
+latitude,longitude,bright_ti4,scan,track,acq_date,acq_time,satellite,instrument,confidence,version,bright_ti5,frp,daynight,type
+-33.99536,150.57521,295.93,0.32,0.55,2025-05-23,1419,N,VIIRS,n,2,281.01,0.31,N,0

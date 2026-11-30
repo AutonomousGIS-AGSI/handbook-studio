@@ -1,0 +1,93 @@
+{
+  "title": "CDC PLACES - County-level crude obesity prevalence (Illinois, 2023)",
+  "created_local": "2026-09-03T11:20:35",
+  "source": {
+    "provider": "CDC PLACES via Socrata SODA (data.cdc.gov)",
+    "catalog_search": {
+      "url": "https://api.us.socrata.com/api/catalog/v1",
+      "query": "PLACES County Data",
+      "domain": "data.cdc.gov"
+    },
+    "dataset": {
+      "id": "swc5-untb",
+      "name": "PLACES: Local Data for Better Health, County Data, 2025 release",
+      "columns_used": {
+        "year": "year",
+        "state_abbr": "stateabbr",
+        "location_desc": null,
+        "county_fips": "locationid",
+        "county_name": "locationname",
+        "measure": "measure",
+        "measure_id": "measureid",
+        "data_value_type": "data_value_type",
+        "data_value": "data_value",
+        "low_confidence_limit": "low_confidence_limit",
+        "high_confidence_limit": "high_confidence_limit",
+        "unit": "data_value_unit",
+        "category": "category",
+        "short_question_text": "short_question_text"
+      },
+      "column_types": {
+        "year": "text",
+        "stateabbr": "text",
+        "statedesc": "text",
+        "locationname": "text",
+        "datasource": "text",
+        "category": "text",
+        "measure": "text",
+        "data_value_unit": "text",
+        "data_value_type": "text",
+        "data_value": "number",
+        "data_value_footnote_symbol": "text",
+        "data_value_footnote": "text",
+        "low_confidence_limit": "number",
+        "high_confidence_limit": "number",
+        "totalpopulation": "number",
+        "totalpop18plus": "number",
+        "locationid": "text",
+        "categoryid": "text",
+        "measureid": "text",
+        "datavaluetypeid": "text",
+        "short_question_text": "text",
+        "geolocation": "point",
+        ":@computed_region_hjsp_umg2": "number",
+        ":@computed_region_skr5_azej": "number"
+      },
+      "soql_query": {
+        "endpoint": "https://data.cdc.gov/resource/swc5-untb.json",
+        "params": {
+          "$where": "year='2023' AND stateabbr='IL' AND lower(measure) like '%obesity%' AND lower(data_value_type) like '%crude%'",
+          "$select": "year, stateabbr, locationid, locationname, measure, data_value, measureid, data_value_type, low_confidence_limit, high_confidence_limit, data_value_unit, category, short_question_text",
+          "$limit": 50000
+        }
+      },
+      "notes": "Filtered to Illinois (IL), year 2023, County level (if column available), measure contains 'obesity', and data value type contains 'crude' (if column available). Year predicate is type-aware with a fallback retry for Socrata typing differences."
+    },
+    "boundaries": {
+      "name": "US Census TIGER/Line 2023 Counties - Illinois (state FIPS 17)",
+      "url_requested": "https://www2.census.gov/geo/tiger/TIGER2023/COUNTY/tl_2023_17_county.zip",
+      "url_used": "https://www2.census.gov/geo/tiger/TIGER2023/COUNTY/tl_2023_us_county.zip",
+      "local_zip": null,
+      "local_shp": null,
+      "crs": "EPSG:4269"
+    }
+  },
+  "outputs": {
+    "csv": "~\\AppData\\Local\\gis-co-scientist\\outputs\\71fd3c133784\\4d92b9ad-450\\test_c6bee155\\cdc_places_il_county_obesity_crude_2023_20260903_112035.csv",
+    "geopackage": {
+      "path": "~\\AppData\\Local\\gis-co-scientist\\outputs\\71fd3c133784\\4d92b9ad-450\\test_c6bee155\\cdc_places_il_county_obesity_crude_2023_20260903_112035.gpkg",
+      "layer": "il_county_obesity_crude_2023",
+      "feature_count": 102
+    }
+  },
+  "data_quality": {
+    "retrieved_rows": 102,
+    "unique_counties_in_table": 102,
+    "polygon_features": 102,
+    "missing_values_after_join": 0
+  },
+  "join": {
+    "key": "county_fips",
+    "description": "5-digit county FIPS (GEOID in TIGER)"
+  }
+}

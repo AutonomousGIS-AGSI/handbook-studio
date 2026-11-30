@@ -1,0 +1,1 @@
+{"preview": {"artifact_ref": "test_636dee82/active_fire_detections_sydney_last5years.csv", "content": "source_url,product,geometry_wkt\n", "delimiter": ",", "kind": "csv", "mime_type": "application/vnd.ms-excel", "name": "active_fire_detections_sydney_last5years.csv", "size_bytes": 32, "truncated": false}, "success": true}

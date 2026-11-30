@@ -1,0 +1,28 @@
+{
+  "task": "Combined county-level crude diabetes prevalence estimates for Miami-Dade County, Florida",
+  "source": "CDC PLACES via Socrata (SoQL)",
+  "places_release_years": [
+    2022,
+    2023,
+    2024,
+    2025
+  ],
+  "row_count": 4,
+  "columns": [
+    "year",
+    "locationid",
+    "locationname",
+    "stateabbr",
+    "measureid",
+    "datavaluetypeid",
+    "data_value_type",
+    "data_value",
+    "totalpopulation",
+    "geolocation",
+    "places_release_year",
+    "places_dataset_id",
+    "places_dataset_title"
+  ],
+  "component_files_dir": "~\\AppData\\Local\\gis-co-scientist\\outputs\\71fd3c133784\\3d7257ef-3cc\\test_d53b1104",
+  "created_timestamp_local": "2026-09-03 11:31:47"
+}

@@ -1,0 +1,24 @@
+{
+  "downloaded_at_utc": "2026-08-29T03:45:36.472788+00:00",
+  "base_url": "https://api.water.usgs.gov/fabric/pygeoapi",
+  "collection_id": "nhdflowline_network",
+  "requested_bbox_lonlat": [
+    -93.35,
+    44.86,
+    -93.15,
+    45.1
+  ],
+  "estimated_numberMatched": 121,
+  "downloaded_feature_count": 121,
+  "page_limit": 200,
+  "tiles_used_count": 1,
+  "tiles_used_lonlat": [
+    [
+      -93.35,
+      44.86,
+      -93.15,
+      45.1
+    ]
+  ],
+  "output_geojson": "~/Library/Application Support/gis-co-scientist/outputs/71fd3c133784/7e57ef33-73d/test_a7e55b5e/usgs_nhdflowline_network_upper_mississippi_minneapolis_bbox.geojson"
+}

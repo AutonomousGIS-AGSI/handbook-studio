@@ -1,0 +1,24 @@
+{
+  "search": {
+    "collection": "sentinel-2-l2a",
+    "bbox_wgs84": [
+      -80.90730527217082,
+      25.349419359748286,
+      -80.85756175521657,
+      25.394532752893806
+    ],
+    "datetime": "2026-07-01T00:00:00Z/2026-07-15T23:59:59Z",
+    "eo:cloud_cover_lt": 10.0,
+    "retrieved_items": 1,
+    "returned_top_n": 1
+  },
+  "matches": [
+    {
+      "id": "S2B_MSIL2A_20260713T160509_R054_T17RMJ_20260713T193142",
+      "datetime": "2026-07-13T16:05:09.024000Z",
+      "eo:cloud_cover": 9.076248,
+      "platform": "Sentinel-2B",
+      "s2:tile_id": null
+    }
+  ]
+}

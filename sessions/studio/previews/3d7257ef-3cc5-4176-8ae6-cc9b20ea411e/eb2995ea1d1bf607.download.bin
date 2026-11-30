@@ -1,0 +1,2 @@
+year,locationid,locationname,stateabbr,measureid,datavaluetypeid,data_value_type,data_value,totalpopulation,geolocation,places_release_year,places_dataset_id,places_dataset_title
+2020,12086,Miami-Dade,FL,DENTAL,CrdPrv,Crude prevalence,57.1,2662777,POINT (-80.5037495 25.6160085),2023,h3ej-a9ec,"PLACES: Local Data for Better Health, County Data 2023 release"

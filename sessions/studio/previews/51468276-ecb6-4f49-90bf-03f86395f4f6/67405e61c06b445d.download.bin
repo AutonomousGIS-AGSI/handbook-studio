@@ -1,0 +1,1101 @@
+{
+  "type": "Feature",
+  "stac_version": "1.0.0",
+  "stac_extensions": [
+    "https://landsat.usgs.gov/stac/landsat-extension/v1.1.1/schema.json",
+    "https://stac-extensions.github.io/view/v1.0.0/schema.json",
+    "https://stac-extensions.github.io/projection/v1.0.0/schema.json",
+    "https://stac-extensions.github.io/eo/v1.0.0/schema.json",
+    "https://stac-extensions.github.io/alternate-assets/v1.1.0/schema.json",
+    "https://stac-extensions.github.io/storage/v1.0.0/schema.json",
+    "https://stac-extensions.github.io/file/v1.0.0/schema.json",
+    "https://stac-extensions.github.io/accuracy/v1.0.0/schema.json",
+    "https://stac-extensions.github.io/card4l/v0.1.0/optical/schema.json",
+    "https://stac-extensions.github.io/classification/v1.0.0/schema.json"
+  ],
+  "id": "LC09_L2SP_043033_20260726_20260727_02_T1_SR",
+  "description": "Landsat Collection 2 Level-2 Surface Reflectance Product",
+  "bbox": [
+    -121.45414093766946,
+    37.84223348142319,
+    -118.82907072452315,
+    39.951189097187296
+  ],
+  "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+      [
+        [
+          -120.94840274620293,
+          39.951189097187296
+        ],
+        [
+          -121.45414093766946,
+          38.23334206196155
+        ],
+        [
+          -119.38708710035911,
+          37.84223348142319
+        ],
+        [
+          -118.82907072452315,
+          39.55789347329002
+        ],
+        [
+          -120.94840274620293,
+          39.951189097187296
+        ]
+      ]
+    ]
+  },
+  "properties": {
+    "datetime": "2026-07-26T18:39:14.944672Z",
+    "eo:cloud_cover": 0.04,
+    "view:sun_azimuth": 129.6128738,
+    "view:sun_elevation": 62.70200415,
+    "platform": "LANDSAT_9",
+    "instruments": [
+      "OLI",
+      "TIRS"
+    ],
+    "view:off_nadir": 0,
+    "landsat:cloud_cover_land": 0.04,
+    "landsat:wrs_type": "2",
+    "landsat:wrs_path": "043",
+    "landsat:wrs_row": "033",
+    "landsat:scene_id": "LC90430332026207LGN00",
+    "landsat:collection_category": "T1",
+    "landsat:collection_number": "02",
+    "landsat:correction": "L2SP",
+    "accuracy:geometric_x_bias": 0,
+    "accuracy:geometric_y_bias": 0,
+    "accuracy:geometric_x_stddev": 2.836,
+    "accuracy:geometric_y_stddev": 3.07,
+    "accuracy:geometric_rmse": 4.18,
+    "proj:epsg": 32610,
+    "proj:shape": [
+      7701,
+      7581
+    ],
+    "proj:transform": [
+      30,
+      0,
+      632985,
+      0,
+      -30,
+      4425015
+    ],
+    "card4l:specification": "SR",
+    "card4l:specification_version": "5.0",
+    "created": "2026-07-27T12:46:22.262Z",
+    "updated": "2026-07-27T12:46:22.262Z"
+  },
+  "assets": {
+    "thumbnail": {
+      "title": "Thumbnail image",
+      "type": "image/jpeg",
+      "roles": [
+        "thumbnail"
+      ],
+      "href": "https://landsatlook.usgs.gov/data/collection02/level-2/standard/oli-tirs/2026/043/033/LC09_L2SP_043033_20260726_20260727_02_T1/LC09_L2SP_043033_20260726_20260727_02_T1_thumb_small.jpeg",
+      "alternate": {
+        "s3": {
+          "storage:platform": "AWS",
+          "storage:requester_pays": true,
+          "href": "s3://usgs-landsat/collection02/level-2/standard/oli-tirs/2026/043/033/LC09_L2SP_043033_20260726_20260727_02_T1/LC09_L2SP_043033_20260726_20260727_02_T1_thumb_small.jpeg"
+        }
+      },
+      "file:checksum": "134064d0d6371ec0b799e3d8b01dd3f9a5c4d6db2fb3797f484ce41f6a20eb0e059ade7daa4a680ac80cbbf30fb27a4b5e42164efd0f9b2c0501c26a41b5c77083e2"
+    },
+    "reduced_resolution_browse": {
+      "title": "Reduced resolution browse image",
+      "type": "image/jpeg",
+      "roles": [
+        "overview"
+      ],
+      "href": "https://landsatlook.usgs.gov/data/collection02/level-2/standard/oli-tirs/2026/043/033/LC09_L2SP_043033_20260726_20260727_02_T1/LC09_L2SP_043033_20260726_20260727_02_T1_thumb_large.jpeg",
+      "alternate": {
+        "s3": {
+          "storage:platform": "AWS",
+          "storage:requester_pays": true,
+          "href": "s3://usgs-landsat/collection02/level-2/standard/oli-tirs/2026/043/033/LC09_L2SP_043033_20260726_20260727_02_T1/LC09_L2SP_043033_20260726_20260727_02_T1_thumb_large.jpeg"
+        }
+      },
+      "file:checksum": "13408c82d8953d8cf761850b70f1c521065677cfe79d5923a93a42e0dc1b000fbe78ff2fdfe510a3669dd4170c8357b1d251059302a2e4f607921e8750ee96b7ed3b"
+    },
+    "index": {
+      "title": "HTML index page",
+      "type": "text/html",
+      "roles": [
+        "metadata"
+      ],
+      "href": "https://landsatlook.usgs.gov/stac-browser/collections/landsat-c2l2-sr/items/LC09_L2SP_043033_20260726_20260727_02_T1_SR"
+    },
+    "MTL.json": {
+      "title": "Product Metadata File (json)",
+      "description": "Collection 2 Level-2 Product Metadata File (json)",
+      "type": "application/json",
+      "roles": [
+        "metadata"
+      ],
+      "href": "https://landsatlook.usgs.gov/data/collection02/level-2/standard/oli-tirs/2026/043/033/LC09_L2SP_043033_20260726_20260727_02_T1/LC09_L2SP_043033_20260726_20260727_02_T1_MTL.json",
+      "alternate": {
+        "s3": {
+          "storage:platform": "AWS",
+          "storage:requester_pays": true,
+          "href": "s3://usgs-landsat/collection02/level-2/standard/oli-tirs/2026/043/033/LC09_L2SP_043033_20260726_20260727_02_T1/LC09_L2SP_043033_20260726_20260727_02_T1_MTL.json"
+        }
+      },
+      "file:checksum": "13402b93fb90e05c235b2e47a614b4ba25a4f129502ba4a10c4e9b288e897c7d957408165dee6dbcfd3d1202748c487fc4802be2d2189de5da701ae88d009e85b4de"
+    },
+    "coastal": {
+      "title": "Coastal/Aerosol Band (B1)",
+      "description": "Collection 2 Level-2 Coastal/Aerosol Band (B1) Surface Reflectance",
+      "type": "image/vnd.stac.geotiff; cloud-optimized=true",
+      "roles": [
+        "data"
+      ],
+      "eo:bands": [
+        {
+          "name": "B1",
+          "common_name": "coastal",
+          "gsd": 30,
+          "center_wavelength": 0.44
+        }
+      ],
+      "href": "https://landsatlook.usgs.gov/data/collection02/level-2/standard/oli-tirs/2026/043/033/LC09_L2SP_043033_20260726_20260727_02_T1/LC09_L2SP_043033_20260726_20260727_02_T1_SR_B1.TIF",
+      "alternate": {
+        "s3": {
+          "storage:platform": "AWS",
+          "storage:requester_pays": true,
+          "href": "s3://usgs-landsat/collection02/level-2/standard/oli-tirs/2026/043/033/LC09_L2SP_043033_20260726_20260727_02_T1/LC09_L2SP_043033_20260726_20260727_02_T1_SR_B1.TIF"
+        }
+      },
+      "file:checksum": "13401ca6678bc5ce8e717e7e0b3cf5c3dddb2b891567ae2f2b053d146d5c4ac1340ffe239a9706008526bc3e3e747c1218266e410d1b6d65a27a05a62598b7e53fe5"
+    },
+    "blue": {
+      "title": "Blue Band (B2)",
+      "description": "Collection 2 Level-2 Blue Band (B2) Surface Reflectance",
+      "type": "image/vnd.stac.geotiff; cloud-optimized=true",
+      "roles": [
+        "data"
+      ],
+      "eo:bands": [
+        {
+          "name": "B2",
+          "common_name": "blue",
+          "gsd": 30,
+          "center_wavelength": 0.48
+        }
+      ],
+      "href": "https://landsatlook.usgs.gov/data/collection02/level-2/standard/oli-tirs/2026/043/033/LC09_L2SP_043033_20260726_20260727_02_T1/LC09_L2SP_043033_20260726_20260727_02_T1_SR_B2.TIF",
+      "alternate": {
+        "s3": {
+          "storage:platform": "AWS",
+          "storage:requester_pays": true,
+          "href": "s3://usgs-landsat/collection02/level-2/standard/oli-tirs/2026/043/033/LC09_L2SP_043033_20260726_20260727_02_T1/LC09_L2SP_043033_20260726_20260727_02_T1_SR_B2.TIF"
+        }
+      },
+      "file:checksum": "13404002c1606740399131567bc96feda2374fc873042f1180432b4a9819fed83d81819bdf5d6e96635838593f179051b6e6b4b3a6160519578162df3598e5a07e82"
+    },
+    "green": {
+      "title": "Green Band (B3)",
+      "description": "Collection 2 Level-2 Green Band (B3) Surface Reflectance",
+      "type": "image/vnd.stac.geotiff; cloud-optimized=true",
+      "roles": [
+        "data"
+      ],
+      "eo:bands": [
+        {
+          "name": "B3",
+          "common_name": "green",
+          "gsd": 30,
+          "center_wavelength": 0.56
+        }
+      ],
+      "href": "https://landsatlook.usgs.gov/data/collection02/level-2/standard/oli-tirs/2026/043/033/LC09_L2SP_043033_20260726_20260727_02_T1/LC09_L2SP_043033_20260726_20260727_02_T1_SR_B3.TIF",
+      "alternate": {
+        "s3": {
+          "storage:platform": "AWS",
+          "storage:requester_pays": true,
+          "href": "s3://usgs-landsat/collection02/level-2/standard/oli-tirs/2026/043/033/LC09_L2SP_043033_20260726_20260727_02_T1/LC09_L2SP_043033_20260726_20260727_02_T1_SR_B3.TIF"
+        }
+      },
+      "file:checksum": "1340e63a0d022809dc5d9ff2e7c94e135f6e95ead5ddb860cbc26060bf279a56cf0de3bcf1eb09c7d2e403aaafccad6faa007ed60c050b65793e51f1e4798d2c7678"
+    },
+    "red": {
+      "title": "Red Band (B4)",
+      "description": "Collection 2 Level-2 Red Band (B4) Surface Reflectance",
+      "type": "image/vnd.stac.geotiff; cloud-optimized=true",
+      "roles": [
+        "data"
+      ],
+      "eo:bands": [
+        {
+          "name": "B4",
+          "common_name": "red",
+          "gsd": 30,
+          "center_wavelength": 0.65
+        }
+      ],
+      "href": "https://landsatlook.usgs.gov/data/collection02/level-2/standard/oli-tirs/2026/043/033/LC09_L2SP_043033_20260726_20260727_02_T1/LC09_L2SP_043033_20260726_20260727_02_T1_SR_B4.TIF",
+      "alternate": {
+        "s3": {
+          "storage:platform": "AWS",
+          "storage:requester_pays": true,
+          "href": "s3://usgs-landsat/collection02/level-2/standard/oli-tirs/2026/043/033/LC09_L2SP_043033_20260726_20260727_02_T1/LC09_L2SP_043033_20260726_20260727_02_T1_SR_B4.TIF"
+        }
+      },
+      "file:checksum": "134041a24724d24ca4d8abf064d3940fbb1db068c273117064a74f8e16a003baeeaa1825d282d2dc19a9df0c1fe7f1fd360e88cde423e5fb5cb4ef12a5d961dffc7a"
+    },
+    "nir08": {
+      "title": "Near Infrared Band 0.8 (B5)",
+      "description": "Collection 2 Level-2 Near Infrared Band 0.8 (B5) Surface Reflectance",
+      "type": "image/vnd.stac.geotiff; cloud-optimized=true",
+      "roles": [
+        "data",
+        "reflectance"
+      ],
+      "eo:bands": [
+        {
+          "name": "B5",
+          "common_name": "nir08",
+          "gsd": 30,
+          "center_wavelength": 0.86
+        }
+      ],
+      "href": "https://landsatlook.usgs.gov/data/collection02/level-2/standard/oli-tirs/2026/043/033/LC09_L2SP_043033_20260726_20260727_02_T1/LC09_L2SP_043033_20260726_20260727_02_T1_SR_B5.TIF",
+      "alternate": {
+        "s3": {
+          "storage:platform": "AWS",
+          "storage:requester_pays": true,
+          "href": "s3://usgs-landsat/collection02/level-2/standard/oli-tirs/2026/043/033/LC09_L2SP_043033_20260726_20260727_02_T1/LC09_L2SP_043033_20260726_20260727_02_T1_SR_B5.TIF"
+        }
+      },
+      "file:checksum": "13407b56fee9f4eaa38c954b02f58d5b9611972014f82e62b79d075d3536becdf9f487c05eddcbdcc78291d310e7d4dc8965103a62846e93931c55c0967c58795505"
+    },
+    "swir16": {
+      "title": "Short-wave Infrared Band 1.6 (B6)",
+      "description": "Collection 2 Level-2 Short-wave Infrared Band 1.6 (B6) Surface Reflectance",
+      "type": "image/vnd.stac.geotiff; cloud-optimized=true",
+      "roles": [
+        "data",
+        "reflectance"
+      ],
+      "eo:bands": [
+        {
+          "name": "B6",
+          "common_name": "swir16",
+          "gsd": 30,
+          "center_wavelength": 1.6
+        }
+      ],
+      "href": "https://landsatlook.usgs.gov/data/collection02/level-2/standard/oli-tirs/2026/043/033/LC09_L2SP_043033_20260726_20260727_02_T1/LC09_L2SP_043033_20260726_20260727_02_T1_SR_B6.TIF",
+      "alternate": {
+        "s3": {
+          "storage:platform": "AWS",
+          "storage:requester_pays": true,
+          "href": "s3://usgs-landsat/collection02/level-2/standard/oli-tirs/2026/043/033/LC09_L2SP_043033_20260726_20260727_02_T1/LC09_L2SP_043033_20260726_20260727_02_T1_SR_B6.TIF"
+        }
+      },
+      "file:checksum": "13400281ab4b27fbac6c0be3c8ef12dc9ba279517ae109c4d7b242a3f196af669cb582f831ecc2faad002535efcea61c457568100bae97c45911fa4f6e04e6a488c5"
+    },
+    "swir22": {
+      "title": "Short-wave Infrared Band 2.2 (B7)",
+      "description": "Collection 2 Level-2 Short-wave Infrared Band 2.2 (B7) Surface Reflectance",
+      "type": "image/vnd.stac.geotiff; cloud-optimized=true",
+      "roles": [
+        "data",
+        "reflectance"
+      ],
+      "eo:bands": [
+        {
+          "name": "B7",
+          "common_name": "swir22",
+          "gsd": 30,
+          "center_wavelength": 2.2
+        }
+      ],
+      "href": "https://landsatlook.usgs.gov/data/collection02/level-2/standard/oli-tirs/2026/043/033/LC09_L2SP_043033_20260726_20260727_02_T1/LC09_L2SP_043033_20260726_20260727_02_T1_SR_B7.TIF",
+      "alternate": {
+        "s3": {
+          "storage:platform": "AWS",
+          "storage:requester_pays": true,
+          "href": "s3://usgs-landsat/collection02/level-2/standard/oli-tirs/2026/043/033/LC09_L2SP_043033_20260726_20260727_02_T1/LC09_L2SP_043033_20260726_20260727_02_T1_SR_B7.TIF"
+        }
+      },
+      "file:checksum": "1340facfaa58ed68fbd5ca526235c1ded906bb04ff9a635d5dadc4ebb167ad6f89e0b3638042392e438606c24f2a009051b24e971a8b14d5b30c8d1b4305cbe86ab2"
+    },
+    "qa_aerosol": {
+      "title": "Aerosol Quality Analysis Band",
+      "description": "Collection 2 Level-2 Aerosol Quality Analysis Band Surface Reflectance",
+      "type": "image/vnd.stac.geotiff; cloud-optimized=true",
+      "roles": [
+        "metadata",
+        "data-mask",
+        "water-mask"
+      ],
+      "classification:bitfields": [
+        {
+          "name": "fill",
+          "description": "Corresponding pixels in L1 image bands are fill",
+          "offset": 0,
+          "length": 1,
+          "classes": [
+            {
+              "name": "not_fill",
+              "description": "L1 image band pixels are not fill",
+              "value": 0
+            },
+            {
+              "name": "fill",
+              "description": "L1 image band pixels are fill",
+              "value": 1
+            }
+          ]
+        },
+        {
+          "name": "retrieval",
+          "description": "Valid aerosol retrieval",
+          "offset": 1,
+          "length": 1,
+          "classes": [
+            {
+              "name": "not_valid",
+              "description": "Aerosol retrieval is not valid",
+              "value": 0
+            },
+            {
+              "name": "valid",
+              "description": "Aerosol retrieval is valid",
+              "value": 1
+            }
+          ]
+        },
+        {
+          "name": "water",
+          "description": "Water mask",
+          "offset": 2,
+          "length": 1,
+          "classes": [
+            {
+              "name": "not_water",
+              "description": "Not water",
+              "value": 0
+            },
+            {
+              "name": "water",
+              "description": "Water",
+              "value": 1
+            }
+          ]
+        },
+        {
+          "name": "unused",
+          "description": "Unused bit",
+          "offset": 3,
+          "length": 1,
+          "classes": [
+            {
+              "name": "unused",
+              "description": "Unused bit",
+              "value": 0
+            }
+          ]
+        },
+        {
+          "name": "unused",
+          "description": "Unused bit",
+          "offset": 4,
+          "length": 1,
+          "classes": [
+            {
+              "name": "unused",
+              "description": "Unused bit",
+              "value": 0
+            }
+          ]
+        },
+        {
+          "name": "interpolated",
+          "description": "Aerosol is interpolated",
+          "offset": 5,
+          "length": 1,
+          "classes": [
+            {
+              "name": "not_interpolated",
+              "description": "Aerosol is not interpolated",
+              "value": 0
+            },
+            {
+              "name": "interpolated",
+              "description": "Aerosol is interpolated",
+              "value": 1
+            }
+          ]
+        },
+        {
+          "name": "level",
+          "description": "Aerosol level",
+          "offset": 6,
+          "length": 2,
+          "classes": [
+            {
+              "name": "climatology",
+              "description": "No aerosol correction applied",
+              "value": 0
+            },
+            {
+              "name": "low",
+              "description": "Low aerosol level",
+              "value": 1
+            },
+            {
+              "name": "medium",
+              "description": "Medium aerosol level",
+              "value": 2
+            },
+            {
+              "name": "high",
+              "description": "High aerosol level",
+              "value": 3
+            }
+          ]
+        }
+      ],
+      "href": "https://landsatlook.usgs.gov/data/collection02/level-2/standard/oli-tirs/2026/043/033/LC09_L2SP_043033_20260726_20260727_02_T1/LC09_L2SP_043033_20260726_20260727_02_T1_SR_QA_AEROSOL.TIF",
+      "alternate": {
+        "s3": {
+          "storage:platform": "AWS",
+          "storage:requester_pays": true,
+          "href": "s3://usgs-landsat/collection02/level-2/standard/oli-tirs/2026/043/033/LC09_L2SP_043033_20260726_20260727_02_T1/LC09_L2SP_043033_20260726_20260727_02_T1_SR_QA_AEROSOL.TIF"
+        }
+      },
+      "file:checksum": "1340d7c144f271d14d9aa195624f2bbbfc4238cf795909793a0abd010deab79a015ef591c54732d1da8520f212306a4b64bdf0145296d9bcbc7ebf4e581160899b8f"
+    },
+    "qa_pixel": {
+      "title": "Pixel Quality Assessment Band",
+      "description": "Collection 2 Level-2 Pixel Quality Assessment Band Surface Reflectance",
+      "type": "image/vnd.stac.geotiff; cloud-optimized=true",
+      "roles": [
+        "cloud",
+        "cloud-shadow",
+        "snow-ice",
+        "water-mask"
+      ],
+      "classification:bitfields": [
+        {
+          "name": "fill",
+          "description": "Corresponding pixels in L1 image bands are fill",
+          "offset": 0,
+          "length": 1,
+          "classes": [
+            {
+              "name": "not_fill",
+              "description": "L1 image band pixels are not fill",
+              "value": 0
+            },
+            {
+              "name": "fill",
+              "description": "L1 image band pixels are fill",
+              "value": 1
+            }
+          ]
+        },
+        {
+          "name": "dilated",
+          "description": "Dilated cloud",
+          "offset": 1,
+          "length": 1,
+          "classes": [
+            {
+              "name": "not_dilated",
+              "description": "Cloud is not dilated or no cloud",
+              "value": 0
+            },
+            {
+              "name": "dilated",
+              "description": "Cloud dilation",
+              "value": 1
+            }
+          ]
+        },
+        {
+          "name": "cirrus",
+          "description": "Cirrus mask",
+          "offset": 2,
+          "length": 1,
+          "classes": [
+            {
+              "name": "not_cirrus",
+              "description": "No confidence level set or low confidence cirrus",
+              "value": 0
+            },
+            {
+              "name": "cirrus",
+              "description": "High confidence cirrus",
+              "value": 1
+            }
+          ]
+        },
+        {
+          "name": "cloud",
+          "description": "Cloud mask",
+          "offset": 3,
+          "length": 1,
+          "classes": [
+            {
+              "name": "not_cloud",
+              "description": "Cloud confidence is not high",
+              "value": 0
+            },
+            {
+              "name": "cloud",
+              "description": "High confidence cloud",
+              "value": 1
+            }
+          ]
+        },
+        {
+          "name": "shadow",
+          "description": "Cloud shadow mask",
+          "offset": 4,
+          "length": 1,
+          "classes": [
+            {
+              "name": "not_shadow",
+              "description": "Cloud shadow confidence is not high",
+              "value": 0
+            },
+            {
+              "name": "shadow",
+              "description": "High confidence cloud shadow",
+              "value": 1
+            }
+          ]
+        },
+        {
+          "name": "snow",
+          "description": "Snow/Ice mask",
+          "offset": 5,
+          "length": 1,
+          "classes": [
+            {
+              "name": "not_snow",
+              "description": "Snow/Ice confidence is not high",
+              "value": 0
+            },
+            {
+              "name": "snow",
+              "description": "High confidence snow cover",
+              "value": 1
+            }
+          ]
+        },
+        {
+          "name": "clear",
+          "description": "Cloud or dilated cloud bits set",
+          "offset": 6,
+          "length": 1,
+          "classes": [
+            {
+              "name": "not_clear",
+              "description": "Cloud or dilated cloud bits are set",
+              "value": 0
+            },
+            {
+              "name": "clear",
+              "description": "Cloud and dilated cloud bits are not set",
+              "value": 1
+            }
+          ]
+        },
+        {
+          "name": "water",
+          "description": "Water mask",
+          "offset": 7,
+          "length": 1,
+          "classes": [
+            {
+              "name": "not_water",
+              "description": "Land or cloud",
+              "value": 0
+            },
+            {
+              "name": "water",
+              "description": "Water",
+              "value": 1
+            }
+          ]
+        },
+        {
+          "name": "cloud_confidence",
+          "description": "Cloud confidence levels",
+          "offset": 8,
+          "length": 2,
+          "classes": [
+            {
+              "name": "not_set",
+              "description": "No confidence level set",
+              "value": 0
+            },
+            {
+              "name": "low",
+              "description": "Low confidence cloud",
+              "value": 1
+            },
+            {
+              "name": "medium",
+              "description": "Medium confidence cloud",
+              "value": 2
+            },
+            {
+              "name": "high",
+              "description": "High confidence cloud",
+              "value": 3
+            }
+          ]
+        },
+        {
+          "name": "shadow_confidence",
+          "description": "Cloud shadow confidence levels",
+          "offset": 10,
+          "length": 2,
+          "classes": [
+            {
+              "name": "not_set",
+              "description": "No confidence level set",
+              "value": 0
+            },
+            {
+              "name": "low",
+              "description": "Low confidence cloud shadow",
+              "value": 1
+            },
+            {
+              "name": "reserved",
+              "description": "Reserved - value not used",
+              "value": 2
+            },
+            {
+              "name": "high",
+              "description": "High confidence cloud shadow",
+              "value": 3
+            }
+          ]
+        },
+        {
+          "name": "snow_confidence",
+          "description": "Snow/Ice confidence levels",
+          "offset": 12,
+          "length": 2,
+          "classes": [
+            {
+              "name": "not_set",
+              "description": "No confidence level set",
+              "value": 0
+            },
+            {
+              "name": "low",
+              "description": "Low confidence snow/ice",
+              "value": 1
+            },
+            {
+              "name": "reserved",
+              "description": "Reserved - value not used",
+              "value": 2
+            },
+            {
+              "name": "high",
+              "description": "High confidence snow/ice",
+              "value": 3
+            }
+          ]
+        },
+        {
+          "name": "cirrus_confidence",
+          "description": "Cirrus confidence levels",
+          "offset": 14,
+          "length": 2,
+          "classes": [
+            {
+              "name": "not_set",
+              "description": "No confidence level set",
+              "value": 0
+            },
+            {
+              "name": "low",
+              "description": "Low confidence cirrus",
+              "value": 1
+            },
+            {
+              "name": "reserved",
+              "description": "Reserved - value not used",
+              "value": 2
+            },
+            {
+              "name": "high",
+              "description": "High confidence cirrus",
+              "value": 3
+            }
+          ]
+        }
+      ],
+      "href": "https://landsatlook.usgs.gov/data/collection02/level-2/standard/oli-tirs/2026/043/033/LC09_L2SP_043033_20260726_20260727_02_T1/LC09_L2SP_043033_20260726_20260727_02_T1_QA_PIXEL.TIF",
+      "alternate": {
+        "s3": {
+          "storage:platform": "AWS",
+          "storage:requester_pays": true,
+          "href": "s3://usgs-landsat/collection02/level-2/standard/oli-tirs/2026/043/033/LC09_L2SP_043033_20260726_20260727_02_T1/LC09_L2SP_043033_20260726_20260727_02_T1_QA_PIXEL.TIF"
+        }
+      },
+      "file:checksum": "1340169c8ecc8954e1ca1abe7f90108dfb500563bc0aa6d5cc101622ee8799c280b733cb668e4b472089602d8a63f6988cf6c0a27ce879ae4defb04683649d46bf64"
+    },
+    "qa_radsat": {
+      "title": "Radiometric Saturation Quality Assessment Band",
+      "description": "Collection 2 Level-2 Radiometric Saturation Quality Assessment Band Surface Reflectance",
+      "type": "image/vnd.stac.geotiff; cloud-optimized=true",
+      "roles": [
+        "saturation"
+      ],
+      "classification:bitfields": [
+        {
+          "name": "band1",
+          "description": "Band 1 radiometric saturation",
+          "offset": 0,
+          "length": 1,
+          "classes": [
+            {
+              "name": "not_saturated",
+              "description": "Band 1 is not saturated",
+              "value": 0
+            },
+            {
+              "name": "saturated",
+              "description": "Band 1 is saturated",
+              "value": 1
+            }
+          ]
+        },
+        {
+          "name": "band2",
+          "description": "Band 2 radiometric saturation",
+          "offset": 1,
+          "length": 1,
+          "classes": [
+            {
+              "name": "not_saturated",
+              "description": "Band 2 is not saturated",
+              "value": 0
+            },
+            {
+              "name": "saturated",
+              "description": "Band 2 is saturated",
+              "value": 1
+            }
+          ]
+        },
+        {
+          "name": "band3",
+          "description": "Band 3 radiometric saturation",
+          "offset": 2,
+          "length": 1,
+          "classes": [
+            {
+              "name": "not_saturated",
+              "description": "Band 3 is not saturated",
+              "value": 0
+            },
+            {
+              "name": "saturated",
+              "description": "Band 3 is saturated",
+              "value": 1
+            }
+          ]
+        },
+        {
+          "name": "band4",
+          "description": "Band 4 radiometric saturation",
+          "offset": 3,
+          "length": 1,
+          "classes": [
+            {
+              "name": "not_saturated",
+              "description": "Band 4 is not saturated",
+              "value": 0
+            },
+            {
+              "name": "saturated",
+              "description": "Band 4 is saturated",
+              "value": 1
+            }
+          ]
+        },
+        {
+          "name": "band5",
+          "description": "Band 5 radiometric saturation",
+          "offset": 4,
+          "length": 1,
+          "classes": [
+            {
+              "name": "not_saturated",
+              "description": "Band 5 is not saturated",
+              "value": 0
+            },
+            {
+              "name": "saturated",
+              "description": "Band 5 is saturated",
+              "value": 1
+            }
+          ]
+        },
+        {
+          "name": "band6",
+          "description": "Band 6 radiometric saturation",
+          "offset": 5,
+          "length": 1,
+          "classes": [
+            {
+              "name": "not_saturated",
+              "description": "Band 6 is not saturated",
+              "value": 0
+            },
+            {
+              "name": "saturated",
+              "description": "Band 6 is saturated",
+              "value": 1
+            }
+          ]
+        },
+        {
+          "name": "band7",
+          "description": "Band 7 radiometric saturation",
+          "offset": 6,
+          "length": 1,
+          "classes": [
+            {
+              "name": "not_saturated",
+              "description": "Band 7 is not saturated",
+              "value": 0
+            },
+            {
+              "name": "saturated",
+              "description": "Band 7 is saturated",
+              "value": 1
+            }
+          ]
+        },
+        {
+          "name": "unused",
+          "description": "Unused bit",
+          "offset": 7,
+          "length": 1,
+          "classes": [
+            {
+              "name": "unused",
+              "description": "Unused bit",
+              "value": 0
+            }
+          ]
+        },
+        {
+          "name": "band9",
+          "description": "Band 9 radiometric saturation",
+          "offset": 8,
+          "length": 1,
+          "classes": [
+            {
+              "name": "not_saturated",
+              "description": "Band 9 is not saturated",
+              "value": 0
+            },
+            {
+              "name": "saturated",
+              "description": "Band 9 is saturated",
+              "value": 1
+            }
+          ]
+        },
+        {
+          "name": "unused",
+          "description": "Unused bit",
+          "offset": 9,
+          "length": 1,
+          "classes": [
+            {
+              "name": "unused",
+              "description": "Unused bit",
+              "value": 0
+            }
+          ]
+        },
+        {
+          "name": "unused",
+          "description": "Unused bit",
+          "offset": 10,
+          "length": 1,
+          "classes": [
+            {
+              "name": "unused",
+              "description": "Unused bit",
+              "value": 0
+            }
+          ]
+        },
+        {
+          "name": "occlusion",
+          "description": "Terrain not visible from sensor due to intervening terrain",
+          "offset": 11,
+          "length": 1,
+          "classes": [
+            {
+              "name": "not_occluded",
+              "description": "Terrain is not occluded",
+              "value": 0
+            },
+            {
+              "name": "occluded",
+              "description": "Terrain is occluded",
+              "value": 1
+            }
+          ]
+        },
+        {
+          "name": "unused",
+          "description": "Unused bit",
+          "offset": 12,
+          "length": 1,
+          "classes": [
+            {
+              "name": "unused",
+              "description": "Unused bit",
+              "value": 0
+            }
+          ]
+        },
+        {
+          "name": "unused",
+          "description": "Unused bit",
+          "offset": 13,
+          "length": 1,
+          "classes": [
+            {
+              "name": "unused",
+              "description": "Unused bit",
+              "value": 0
+            }
+          ]
+        },
+        {
+          "name": "unused",
+          "description": "Unused bit",
+          "offset": 14,
+          "length": 1,
+          "classes": [
+            {
+              "name": "unused",
+              "description": "Unused bit",
+              "value": 0
+            }
+          ]
+        },
+        {
+          "name": "unused",
+          "description": "Unused bit",
+          "offset": 15,
+          "length": 1,
+          "classes": [
+            {
+              "name": "unused",
+              "description": "Unused bit",
+              "value": 0
+            }
+          ]
+        }
+      ],
+      "href": "https://landsatlook.usgs.gov/data/collection02/level-2/standard/oli-tirs/2026/043/033/LC09_L2SP_043033_20260726_20260727_02_T1/LC09_L2SP_043033_20260726_20260727_02_T1_QA_RADSAT.TIF",
+      "alternate": {
+        "s3": {
+          "storage:platform": "AWS",
+          "storage:requester_pays": true,
+          "href": "s3://usgs-landsat/collection02/level-2/standard/oli-tirs/2026/043/033/LC09_L2SP_043033_20260726_20260727_02_T1/LC09_L2SP_043033_20260726_20260727_02_T1_QA_RADSAT.TIF"
+        }
+      },
+      "file:checksum": "134097e62f95b878aa82ea86d91741d8377b7e09df5d384db36d96e9aa732486fee55d4e97c7ca3459d60d58e54e22500282b31b626cdf953bfbb911ad7de2677825"
+    },
+    "ANG.txt": {
+      "title": "Angle Coefficients File",
+      "description": "Collection 2 Level-2 Angle Coefficients File (ANG)",
+      "type": "text/plain",
+      "roles": [
+        "metadata"
+      ],
+      "href": "https://landsatlook.usgs.gov/data/collection02/level-2/standard/oli-tirs/2026/043/033/LC09_L2SP_043033_20260726_20260727_02_T1/LC09_L2SP_043033_20260726_20260727_02_T1_ANG.txt",
+      "alternate": {
+        "s3": {
+          "storage:platform": "AWS",
+          "storage:requester_pays": true,
+          "href": "s3://usgs-landsat/collection02/level-2/standard/oli-tirs/2026/043/033/LC09_L2SP_043033_20260726_20260727_02_T1/LC09_L2SP_043033_20260726_20260727_02_T1_ANG.txt"
+        }
+      },
+      "file:checksum": "1340b53adf7b54d415487d67f4b0fd108884a7081d966da0ac5f5767b94d746f70afa9bccdf90fae0d25af0d01246fc07801bab58d6ff8acb792bd9dfdd1d12009fe"
+    },
+    "MTL.txt": {
+      "title": "Product Metadata File",
+      "description": "Collection 2 Level-2 Product Metadata File (MTL)",
+      "type": "text/plain",
+      "roles": [
+        "metadata"
+      ],
+      "href": "https://landsatlook.usgs.gov/data/collection02/level-2/standard/oli-tirs/2026/043/033/LC09_L2SP_043033_20260726_20260727_02_T1/LC09_L2SP_043033_20260726_20260727_02_T1_MTL.txt",
+      "alternate": {
+        "s3": {
+          "storage:platform": "AWS",
+          "storage:requester_pays": true,
+          "href": "s3://usgs-landsat/collection02/level-2/standard/oli-tirs/2026/043/033/LC09_L2SP_043033_20260726_20260727_02_T1/LC09_L2SP_043033_20260726_20260727_02_T1_MTL.txt"
+        }
+      },
+      "file:checksum": "1340cd64732e26020cb01de2f73dc7e5832146f6722dc5087ab0bf4a21c1ec0ed3b470ba74cb012295237755f800c578c248ef8c80c930d9ecd22e77ea325ad5e32f"
+    },
+    "MTL.xml": {
+      "title": "Product Metadata File (xml)",
+      "description": "Collection 2 Level-2 Product Metadata File (xml)",
+      "type": "application/xml",
+      "roles": [
+        "metadata"
+      ],
+      "href": "https://landsatlook.usgs.gov/data/collection02/level-2/standard/oli-tirs/2026/043/033/LC09_L2SP_043033_20260726_20260727_02_T1/LC09_L2SP_043033_20260726_20260727_02_T1_MTL.xml",
+      "alternate": {
+        "s3": {
+          "storage:platform": "AWS",
+          "storage:requester_pays": true,
+          "href": "s3://usgs-landsat/collection02/level-2/standard/oli-tirs/2026/043/033/LC09_L2SP_043033_20260726_20260727_02_T1/LC09_L2SP_043033_20260726_20260727_02_T1_MTL.xml"
+        }
+      },
+      "file:checksum": "13406fcb521ca38813a021ced798b82352ecb3f641b0bb109bb172301d3c9bc29de74f155928794e4d0c576f3271b4ae7793aa53fccdae068e4cdcca54a01347791b"
+    }
+  },
+  "links": [
+    {
+      "rel": "self",
+      "type": "application/geo+json",
+      "href": "https://landsatlook.usgs.gov/stac-server/collections/landsat-c2l2-sr/items/LC09_L2SP_043033_20260726_20260727_02_T1_SR"
+    },
+    {
+      "rel": "parent",
+      "type": "application/json",
+      "href": "https://landsatlook.usgs.gov/stac-server/collections/landsat-c2l2-sr"
+    },
+    {
+      "rel": "collection",
+      "type": "application/json",
+      "href": "https://landsatlook.usgs.gov/stac-server/collections/landsat-c2l2-sr"
+    },
+    {
+      "rel": "root",
+      "type": "application/json",
+      "href": "https://landsatlook.usgs.gov/stac-server"
+    }
+  ],
+  "collection": "landsat-c2l2-sr"
+}

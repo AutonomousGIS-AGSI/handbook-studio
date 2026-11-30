@@ -1,0 +1,68 @@
+year,locationid,locationname,statedesc,stateabbr,measure,measureid,data_value_type,datavaluetypeid,data_value,low_confidence_limit,high_confidence_limit,totalpopulation,totalpop18plus
+2023,12001,Alachua,Florida,FL,Diagnosed diabetes among adults,DIABETES,Crude prevalence,CrdPrv,10.5,9.1,12.1,285994,235265
+2023,12003,Baker,Florida,FL,Diagnosed diabetes among adults,DIABETES,Crude prevalence,CrdPrv,12.3,10.6,14.1,28368,21295
+2023,12005,Bay,Florida,FL,Diagnosed diabetes among adults,DIABETES,Crude prevalence,CrdPrv,11.9,10.3,13.6,190769,150387
+2023,12007,Bradford,Florida,FL,Diagnosed diabetes among adults,DIABETES,Crude prevalence,CrdPrv,14.4,12.6,16.5,27858,21945
+2023,12009,Brevard,Florida,FL,Diagnosed diabetes among adults,DIABETES,Crude prevalence,CrdPrv,13.1,11.3,15.2,643979,528274
+2023,12011,Broward,Florida,FL,Diagnosed diabetes among adults,DIABETES,Crude prevalence,CrdPrv,13.5,11.7,15.5,1962531,1559291
+2023,12013,Calhoun,Florida,FL,Diagnosed diabetes among adults,DIABETES,Crude prevalence,CrdPrv,15.2,13.2,17.3,13470,10766
+2023,12015,Charlotte,Florida,FL,Diagnosed diabetes among adults,DIABETES,Crude prevalence,CrdPrv,15.6,13.3,17.9,206134,181904
+2023,12017,Citrus,Florida,FL,Diagnosed diabetes among adults,DIABETES,Crude prevalence,CrdPrv,15.8,13.4,18.1,166696,142235
+2023,12019,Clay,Florida,FL,Diagnosed diabetes among adults,DIABETES,Crude prevalence,CrdPrv,12.2,10.5,13.9,232439,179750
+2023,12021,Collier,Florida,FL,Diagnosed diabetes among adults,DIABETES,Crude prevalence,CrdPrv,13.7,11.8,15.7,404310,339282
+2023,12023,Columbia,Florida,FL,Diagnosed diabetes among adults,DIABETES,Crude prevalence,CrdPrv,15.1,13.3,17.0,73063,57020
+2023,12027,DeSoto,Florida,FL,Diagnosed diabetes among adults,DIABETES,Crude prevalence,CrdPrv,17.6,15.4,19.9,35979,29486
+2023,12029,Dixie,Florida,FL,Diagnosed diabetes among adults,DIABETES,Crude prevalence,CrdPrv,16.1,13.9,18.2,17465,14301
+2023,12031,Duval,Florida,FL,Diagnosed diabetes among adults,DIABETES,Crude prevalence,CrdPrv,12.8,11.1,14.4,1030822,801179
+2023,12033,Escambia,Florida,FL,Diagnosed diabetes among adults,DIABETES,Crude prevalence,CrdPrv,12.8,11.2,14.7,326928,258632
+2023,12035,Flagler,Florida,FL,Diagnosed diabetes among adults,DIABETES,Crude prevalence,CrdPrv,13.7,11.9,15.6,131439,110520
+2023,12037,Franklin,Florida,FL,Diagnosed diabetes among adults,DIABETES,Crude prevalence,CrdPrv,15.3,13.2,17.6,12594,10717
+2023,12039,Gadsden,Florida,FL,Diagnosed diabetes among adults,DIABETES,Crude prevalence,CrdPrv,19.2,17.1,21.4,43833,34200
+2023,12041,Gilchrist,Florida,FL,Diagnosed diabetes among adults,DIABETES,Crude prevalence,CrdPrv,12.8,11.1,14.6,19587,15406
+2023,12043,Glades,Florida,FL,Diagnosed diabetes among adults,DIABETES,Crude prevalence,CrdPrv,17.7,15.4,20.1,12786,11132
+2023,12045,Gulf,Florida,FL,Diagnosed diabetes among adults,DIABETES,Crude prevalence,CrdPrv,14.1,12.1,16.1,15693,13114
+2023,12047,Hamilton,Florida,FL,Diagnosed diabetes among adults,DIABETES,Crude prevalence,CrdPrv,17.6,15.4,20.0,13471,10639
+2023,12049,Hardee,Florida,FL,Diagnosed diabetes among adults,DIABETES,Crude prevalence,CrdPrv,15.6,13.8,17.6,25760,19295
+2023,12051,Hendry,Florida,FL,Diagnosed diabetes among adults,DIABETES,Crude prevalence,CrdPrv,16.8,14.8,19.0,43333,32457
+2023,12053,Hernando,Florida,FL,Diagnosed diabetes among adults,DIABETES,Crude prevalence,CrdPrv,14.9,12.8,17.0,212807,173370
+2023,12055,Highlands,Florida,FL,Diagnosed diabetes among adults,DIABETES,Crude prevalence,CrdPrv,18.3,15.9,20.9,107614,89745
+2023,12057,Hillsborough,Florida,FL,Diagnosed diabetes among adults,DIABETES,Crude prevalence,CrdPrv,12.5,10.8,14.1,1535564,1206004
+2023,12059,Holmes,Florida,FL,Diagnosed diabetes among adults,DIABETES,Crude prevalence,CrdPrv,14.5,12.6,16.5,19944,15826
+2023,12061,Indian River,Florida,FL,Diagnosed diabetes among adults,DIABETES,Crude prevalence,CrdPrv,14.3,12.3,16.4,169795,144567
+2023,12063,Jackson,Florida,FL,Diagnosed diabetes among adults,DIABETES,Crude prevalence,CrdPrv,15.6,13.7,17.7,48622,39341
+2023,12065,Jefferson,Florida,FL,Diagnosed diabetes among adults,DIABETES,Crude prevalence,CrdPrv,16.3,14.1,18.6,15450,12807
+2023,12067,Lafayette,Florida,FL,Diagnosed diabetes among adults,DIABETES,Crude prevalence,CrdPrv,14.6,12.6,16.6,8078,6495
+2023,12069,Lake,Florida,FL,Diagnosed diabetes among adults,DIABETES,Crude prevalence,CrdPrv,14.5,12.6,16.5,424462,344053
+2023,12071,Lee,Florida,FL,Diagnosed diabetes among adults,DIABETES,Crude prevalence,CrdPrv,14.5,12.6,16.6,834573,692259
+2023,12073,Leon,Florida,FL,Diagnosed diabetes among adults,DIABETES,Crude prevalence,CrdPrv,10.6,9.2,12.1,296913,242508
+2023,12075,Levy,Florida,FL,Diagnosed diabetes among adults,DIABETES,Crude prevalence,CrdPrv,16.1,14.1,18.4,46545,37523
+2023,12077,Liberty,Florida,FL,Diagnosed diabetes among adults,DIABETES,Crude prevalence,CrdPrv,14.3,12.3,16.3,7706,6342
+2023,12079,Madison,Florida,FL,Diagnosed diabetes among adults,DIABETES,Crude prevalence,CrdPrv,16.8,14.7,18.8,18519,15063
+2023,12081,Manatee,Florida,FL,Diagnosed diabetes among adults,DIABETES,Crude prevalence,CrdPrv,14.0,12.1,16.1,441095,365149
+2023,12083,Marion,Florida,FL,Diagnosed diabetes among adults,DIABETES,Crude prevalence,CrdPrv,14.9,12.9,16.9,409959,333326
+2023,12085,Martin,Florida,FL,Diagnosed diabetes among adults,DIABETES,Crude prevalence,CrdPrv,13.6,11.6,15.8,163315,137320
+2023,12086,Miami-Dade,Florida,FL,Diagnosed diabetes among adults,DIABETES,Crude prevalence,CrdPrv,15.4,13.4,17.5,2686867,2154272
+2023,12087,Monroe,Florida,FL,Diagnosed diabetes among adults,DIABETES,Crude prevalence,CrdPrv,13.2,11.3,15.2,80614,68170
+2023,12089,Nassau,Florida,FL,Diagnosed diabetes among adults,DIABETES,Crude prevalence,CrdPrv,11.6,10.1,13.4,101501,82029
+2023,12091,Okaloosa,Florida,FL,Diagnosed diabetes among adults,DIABETES,Crude prevalence,CrdPrv,10.8,9.3,12.5,218464,169246
+2023,12093,Okeechobee,Florida,FL,Diagnosed diabetes among adults,DIABETES,Crude prevalence,CrdPrv,15.6,13.7,17.7,41427,32401
+2023,12095,Orange,Florida,FL,Diagnosed diabetes among adults,DIABETES,Crude prevalence,CrdPrv,11.7,10.3,13.3,1471416,1160505
+2023,12097,Osceola,Florida,FL,Diagnosed diabetes among adults,DIABETES,Crude prevalence,CrdPrv,13.4,11.7,15.2,437784,333862
+2023,12099,Palm Beach,Florida,FL,Diagnosed diabetes among adults,DIABETES,Crude prevalence,CrdPrv,13.7,11.9,15.5,1533801,1247769
+2023,12101,Pasco,Florida,FL,Diagnosed diabetes among adults,DIABETES,Crude prevalence,CrdPrv,12.8,11.2,14.6,632996,504907
+2023,12103,Pinellas,Florida,FL,Diagnosed diabetes among adults,DIABETES,Crude prevalence,CrdPrv,13.1,11.3,15.0,961596,816023
+2023,12105,Polk,Florida,FL,Diagnosed diabetes among adults,DIABETES,Crude prevalence,CrdPrv,13.6,11.9,15.3,818330,638484
+2023,12107,Putnam,Florida,FL,Diagnosed diabetes among adults,DIABETES,Crude prevalence,CrdPrv,17.5,15.3,19.7,75955,59956
+2023,12109,St. Johns,Florida,FL,Diagnosed diabetes among adults,DIABETES,Crude prevalence,CrdPrv,10.6,8.9,12.4,320110,251521
+2023,12111,St. Lucie,Florida,FL,Diagnosed diabetes among adults,DIABETES,Crude prevalence,CrdPrv,14.5,12.7,16.5,373586,300271
+2023,12113,Santa Rosa,Florida,FL,Diagnosed diabetes among adults,DIABETES,Crude prevalence,CrdPrv,10.9,9.3,12.5,203162,158829
+2023,12115,Sarasota,Florida,FL,Diagnosed diabetes among adults,DIABETES,Crude prevalence,CrdPrv,13.0,10.9,15.1,469013,403873
+2023,12117,Seminole,Florida,FL,Diagnosed diabetes among adults,DIABETES,Crude prevalence,CrdPrv,11.0,9.5,12.5,484271,385528
+2023,12119,Sumter,Florida,FL,Diagnosed diabetes among adults,DIABETES,Crude prevalence,CrdPrv,16.0,13.5,18.7,151565,140704
+2023,12121,Suwannee,Florida,FL,Diagnosed diabetes among adults,DIABETES,Crude prevalence,CrdPrv,15.0,12.9,17.1,46130,36557
+2023,12123,Taylor,Florida,FL,Diagnosed diabetes among adults,DIABETES,Crude prevalence,CrdPrv,15.9,14.0,18.1,21582,17040
+2023,12125,Union,Florida,FL,Diagnosed diabetes among adults,DIABETES,Crude prevalence,CrdPrv,14.5,12.6,16.4,15532,12084
+2023,12127,Volusia,Florida,FL,Diagnosed diabetes among adults,DIABETES,Crude prevalence,CrdPrv,13.5,11.7,15.5,590357,487914
+2023,12129,Wakulla,Florida,FL,Diagnosed diabetes among adults,DIABETES,Crude prevalence,CrdPrv,12.6,11.0,14.5,36449,28876
+2023,12131,Walton,Florida,FL,Diagnosed diabetes among adults,DIABETES,Crude prevalence,CrdPrv,12.3,10.6,14.3,86354,68437
+2023,12133,Washington,Florida,FL,Diagnosed diabetes among adults,DIABETES,Crude prevalence,CrdPrv,15.1,13.2,17.0,25602,20435

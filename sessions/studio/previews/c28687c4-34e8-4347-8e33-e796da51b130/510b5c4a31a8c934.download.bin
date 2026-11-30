@@ -1,0 +1,32 @@
+{
+  "title": "OSM Hospitals within Portland, Oregon bounding box",
+  "source": "OpenStreetMap via Overpass API (public instance overpass-api.de)",
+  "endpoint": "https://overpass-api.de/api/interpreter",
+  "bbox_south_west_north_east": [
+    45.43,
+    -122.84,
+    45.61,
+    -122.52
+  ],
+  "tile_grid_nx_ny": [
+    2,
+    2
+  ],
+  "tag_filter": {
+    "amenity": "hospital"
+  },
+  "output_files": {
+    "tiles_dir": "~/Library/Application Support/gis-co-scientist/outputs/71fd3c133784/c28687c4-34e/test_0d5cb789/raw_tiles_overpass_json",
+    "combined_raw_json": "~/Library/Application Support/gis-co-scientist/outputs/71fd3c133784/c28687c4-34e/test_0d5cb789/overpass_hospitals_portland_combined_raw_elements.json",
+    "csv": "~/Library/Application Support/gis-co-scientist/outputs/71fd3c133784/c28687c4-34e/test_0d5cb789/overpass_hospitals_portland.csv",
+    "gpkg": "~/Library/Application Support/gis-co-scientist/outputs/71fd3c133784/c28687c4-34e/test_0d5cb789/overpass_hospitals_portland.gpkg",
+    "gpkg_layer": "hospitals",
+    "geojson": "~/Library/Application Support/gis-co-scientist/outputs/71fd3c133784/c28687c4-34e/test_0d5cb789/overpass_hospitals_portland.geojson"
+  },
+  "counts": {
+    "deduplicated_features": 10,
+    "raw_elements_combined_across_tiles": 10
+  },
+  "crs": "EPSG:4326",
+  "created_at_utc": "2026-08-27T19:52:19.463639+00:00"
+}

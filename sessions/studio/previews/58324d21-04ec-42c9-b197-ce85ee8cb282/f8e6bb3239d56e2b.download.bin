@@ -1,0 +1,38 @@
+{
+  "created_utc": "2026-08-27T20:52:45.766163+00:00",
+  "task": "Retrieve all coffee shops within Times Square, NYC",
+  "data_source": "OpenStreetMap via Overpass API (public instance overpass-api.de)",
+  "overpass_endpoint": "https://overpass-api.de/api/interpreter",
+  "place_name_geocoded": "Times Square, Manhattan, New York City, New York, USA",
+  "boundary_source": "osmnx.geocode_to_gdf (Nominatim)",
+  "crs": "EPSG:4326",
+  "tile_grid_nx_ny": [
+    2,
+    2
+  ],
+  "boundary_bbox_south_west_north_east": [
+    40.7558313,
+    -73.9870666,
+    40.7591362,
+    -73.9845108
+  ],
+  "tag_filters": [
+    "nwr[\"amenity\"=\"cafe\"]",
+    "nwr[\"shop\"=\"coffee\"]"
+  ],
+  "counts": {
+    "unique_elements_returned": 3,
+    "rows_with_coords": 3,
+    "within_times_square_polygon": 0
+  },
+  "outputs": {
+    "raw_overpass_json": "~/Library/Application Support/gis-co-scientist/outputs/71fd3c133784/58324d21-04e/test_5fdb9d9f/overpass_times_square_coffee_raw.json",
+    "csv": "~/Library/Application Support/gis-co-scientist/outputs/71fd3c133784/58324d21-04e/test_5fdb9d9f/times_square_coffee_shops.csv",
+    "geopackage": {
+      "path": "~/Library/Application Support/gis-co-scientist/outputs/71fd3c133784/58324d21-04e/test_5fdb9d9f/times_square_coffee_shops.gpkg",
+      "layer": "coffee_shops_times_square",
+      "feature_count": 0
+    }
+  },
+  "notes": "Ways/relations are represented by Overpass 'center' points (out center)."
+}

@@ -1,0 +1,3 @@
+id,datetime,eo:cloud_cover,platform,constellation,mgrs:utm_zone,mgrs:latitude_band,mgrs:grid_square
+S2C_11SMU_20260706_0_L2A,2026-07-06T18:44:44.691000Z,0.037893,sentinel-2c,sentinel-2,11,S,MU
+S2B_11SMU_20260701_0_L2A,2026-07-01T18:44:42.332000Z,0.671424,sentinel-2b,sentinel-2,11,S,MU

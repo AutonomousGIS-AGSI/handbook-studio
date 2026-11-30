@@ -1,0 +1,24 @@
+{
+  "task": "Retrieve the most recent active fire detections within the last 5 years for Sydney, Australia",
+  "source": "NASA FIRMS",
+  "run_utc": "2026-08-28T21:08:54.359675+00:00",
+  "place_query": "Sydney, New South Wales, Australia",
+  "window_start_date": "2021-08-28",
+  "window_end_date": "2026-08-28",
+  "aoi_bbox_epsg4326": {
+    "minx": 150.260825,
+    "miny": -34.2598367,
+    "maxx": 151.343898,
+    "maxy": -33.3641864
+  },
+  "outputs": {
+    "boundary_gpkg": "~/Library/Application Support/gis-co-scientist/outputs/71fd3c133784/29939c25-7c0/test_636dee82/sydney_boundary.gpkg",
+    "fires_gpkg": "~/Library/Application Support/gis-co-scientist/outputs/71fd3c133784/29939c25-7c0/test_636dee82/active_fire_detections_sydney_last5years.gpkg",
+    "fires_geojson": "~/Library/Application Support/gis-co-scientist/outputs/71fd3c133784/29939c25-7c0/test_636dee82/active_fire_detections_sydney_last5years.geojson",
+    "fires_csv": "~/Library/Application Support/gis-co-scientist/outputs/71fd3c133784/29939c25-7c0/test_636dee82/active_fire_detections_sydney_last5years.csv"
+  },
+  "downloads": [],
+  "record_count": 0,
+  "crs": "EPSG:4326",
+  "notes": "Files were discovered by parsing FIRMS public directory listings (no hard-coded filenames). This script tries both /data/active_fire/ and /active_fire/ directory roots for robustness. If yearly/regional archives were not present, the script may fall back to recent (e.g., 7d) products, which are still within the last-5-years window."
+}

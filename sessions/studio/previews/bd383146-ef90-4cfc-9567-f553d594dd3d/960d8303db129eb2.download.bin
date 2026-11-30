@@ -1,0 +1,39 @@
+{
+  "created_utc": "2026-09-02T18:26:49.070895+00:00",
+  "source": {
+    "provider": "CDC PLACES via Socrata SODA 2.1",
+    "dataset_id": "swc5-untb",
+    "endpoint": "https://data.cdc.gov/resource/swc5-untb.json"
+  },
+  "query": {
+    "where": "stateabbr='IL' AND measureid='OBESITY' AND datavaluetypeid='CrdPrv'",
+    "select": [
+      "year",
+      "locationid",
+      "locationname",
+      "statedesc",
+      "stateabbr",
+      "measure",
+      "measureid",
+      "data_value_type",
+      "datavaluetypeid",
+      "data_value",
+      "low_confidence_limit",
+      "high_confidence_limit",
+      "totalpopulation",
+      "totalpop18plus"
+    ],
+    "order": "locationid,year",
+    "pagination": {
+      "limit": 50000,
+      "final_offset": 0
+    }
+  },
+  "row_counts": {
+    "estimated_at_start": 102,
+    "downloaded": 102
+  },
+  "output_files": [
+    "~\\AppData\\Local\\gis-co-scientist\\outputs\\71fd3c133784\\bd383146-ef9\\test_5232659a\\cdc_places_county_IL_obesity_crude_prevalence_crdprv_swc5-untb.csv"
+  ]
+}

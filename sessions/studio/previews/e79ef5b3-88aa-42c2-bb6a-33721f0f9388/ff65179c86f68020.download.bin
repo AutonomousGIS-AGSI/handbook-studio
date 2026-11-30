@@ -1,0 +1,20 @@
+{
+  "title": "USGS Quaternary Fault and Fold Database - Fault features (SF Bay Area bbox)",
+  "source": "USGS Quaternary Fault and Fold Database (ArcGIS FeatureServer)",
+  "layer_endpoint": "https://services.arcgis.com/v01gqwM5QqNysAAi/ArcGIS/rest/services/USGS_Quaternary_Fault_and_Fold_Database/FeatureServer/5",
+  "retrieved_at_utc": "2026-08-29T04:17:16.524054+00:00",
+  "aoi_bbox_wgs84": {
+    "xmin": -123.2,
+    "ymin": 36.7,
+    "xmax": -121.2,
+    "ymax": 38.9
+  },
+  "where": "1=1",
+  "tiles_used": 1,
+  "tile_counts": [
+    6153
+  ],
+  "features_total_written": 6153,
+  "unique_OBJECTID_count": 6153,
+  "notes": "Features may include duplicates across tiles; deduplicated by OBJECTID."
+}

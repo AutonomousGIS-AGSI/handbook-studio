@@ -1,0 +1,9 @@
+USGS The National Map 3DEP Elevation Dynamic Elevation Service (OGC WCS)
+Base WCS URL: https://elevation.nationalmap.gov/arcgis/services/3DEPElevation/ImageServer/WCSServer
+WCS version: 2.0.1
+CoverageId: DEP3Elevation
+Query method: tiny GetCoverage window around each point in EPSG:3857, SCALESIZE=3x3
+Window half-size: 15.0 meters (bbox size: 30.0m x 30.0m)
+Elevation extraction: median of valid pixels in returned 3x3 raster window
+Output CSV: ~\AppData\Local\gis-co-scientist\outputs\71fd3c133784\c679f084-abb\test_f171f2cd\yellowstone_trailheads_usgs_3dep_elevations_m.csv
+Successful points: 10 of 10

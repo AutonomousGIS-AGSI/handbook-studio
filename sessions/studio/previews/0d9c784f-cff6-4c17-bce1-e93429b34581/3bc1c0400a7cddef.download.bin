@@ -1,0 +1,15 @@
+{
+  "source": "USGS NHGF Fabric pygeoapi (OGC API - Features)",
+  "base_url": "https://api.water.usgs.gov/fabric/pygeoapi",
+  "collection_id": "nhdwaterbody",
+  "requested_bbox_lonlat": [
+    -75.7,
+    43.8,
+    -73.1,
+    45.2
+  ],
+  "estimated_numberMatched": 2327,
+  "downloaded_feature_count": 2324,
+  "page_limit": 200,
+  "output_geojson": "~\\AppData\\Local\\gis-co-scientist\\outputs\\71fd3c133784\\0d9c784f-cff\\test_14d61d9b\\usgs_nhdwaterbody_adirondacks_bbox.geojson"
+}

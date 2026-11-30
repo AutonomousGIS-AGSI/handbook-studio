@@ -1,0 +1,46 @@
+{
+  "created_utc": "2026-09-02T08:04:18Z",
+  "place_query": "Mount Rainier, Washington, USA",
+  "geocoded_lat_lon": {
+    "lat": 46.8522029,
+    "lon": -121.7575158
+  },
+  "service_directory_discovery_base": "https://carto.nationalmap.gov/arcgis/rest/services",
+  "selected_service_name": "contours",
+  "wms_endpoint": "https://carto.nationalmap.gov/arcgis/services/contours/MapServer/WMSServer",
+  "wms_version": "1.3.0",
+  "selected_layer": {
+    "name": "12",
+    "title": "Normal Index Contours"
+  },
+  "request": {
+    "bbox_epsg3857": [
+      -13578984.65910996,
+      5892983.102409572,
+      -13528984.65910996,
+      5942983.102409572
+    ],
+    "crs": "EPSG:3857",
+    "width": 2048,
+    "height": 2048,
+    "format": "image/png",
+    "wms_params": {
+      "SERVICE": "WMS",
+      "REQUEST": "GetMap",
+      "VERSION": "1.3.0",
+      "LAYERS": "12",
+      "STYLES": "",
+      "CRS": "EPSG:3857",
+      "BBOX": "-13578984.659,5892983.102,-13528984.659,5942983.102",
+      "WIDTH": "2048",
+      "HEIGHT": "2048",
+      "FORMAT": "image/png",
+      "TRANSPARENT": "TRUE"
+    }
+  },
+  "outputs": {
+    "image_png": "usgs_tnm_contours_mount_rainier_wms.png",
+    "world_file_pgw": "usgs_tnm_contours_mount_rainier_wms.pgw",
+    "projection_prj": "usgs_tnm_contours_mount_rainier_wms.prj"
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "source": "CDC PLACES (data.cdc.gov) via Socrata SODA",
+  "selected_dataset": {
+    "view_id": "cwsq-ngmh",
+    "name": "PLACES: Local Data for Better Health, Census Tract Data, 2025 release",
+    "type": "dataset"
+  },
+  "endpoints": {
+    "base_url": "https://data.cdc.gov/resource/cwsq-ngmh.json",
+    "meta_url": "https://data.cdc.gov/api/views/cwsq-ngmh.json",
+    "catalog_url": "https://api.us.socrata.com/api/catalog/v1"
+  },
+  "catalog_query": {
+    "q": "PLACES Census Tract Data 2025",
+    "params": {
+      "domains": "data.cdc.gov",
+      "q": "PLACES Census Tract Data 2025",
+      "limit": 50
+    }
+  },
+  "filters": {
+    "desired_state": "SC",
+    "desired_measureid": "DEPRESSION",
+    "desired_datavaluetypeid": "CrdPrv",
+    "desired_release_year": "2025",
+    "effective_where": "stateabbr='SC' AND measureid='DEPRESSION' AND datavaluetypeid='CrdPrv'"
+  },
+  "select": "year,locationid,locationname,statedesc,stateabbr,measure,measureid,data_value_type,datavaluetypeid,data_value,low_confidence_limit,high_confidence_limit,totalpopulation,totalpop18plus",
+  "counts": {
+    "initial_estimated_rows": 1312,
+    "downloaded_rows": 1312,
+    "skipped_offsets": []
+  },
+  "detected_fields": {
+    "measureid": "measureid",
+    "datavaluetypeid": "datavaluetypeid",
+    "year/release": "year",
+    "stateabbr": "stateabbr",
+    "statedesc": "statedesc",
+    "locationid": "locationid",
+    "locationname": "locationname"
+  },
+  "generated_files": {
+    "csv": "~\\AppData\\Local\\gis-co-scientist\\outputs\\71fd3c133784\\00bd3c50-ce3\\test_2b39d924\\cdc_places_tract_sc_depression_crdprv_2025_cwsq-ngmh.csv"
+  }
+}

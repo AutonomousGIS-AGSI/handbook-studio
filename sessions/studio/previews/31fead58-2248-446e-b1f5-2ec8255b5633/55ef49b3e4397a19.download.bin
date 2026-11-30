@@ -1,0 +1,37 @@
+{
+  "created_utc": "2026-09-01T21:40:03.874055+00:00",
+  "output_dir": "~\\AppData\\Local\\gis-co-scientist\\outputs\\71fd3c133784\\31fead58-224\\test_3a859e21",
+  "aoi": {
+    "type": "Polygon",
+    "bbox_wgs84": [
+      -80.90730527217082,
+      25.349419359748286,
+      -80.85756175521657,
+      25.394532752893806
+    ],
+    "center_wgs84": {
+      "lon": -80.88243813185564,
+      "lat": 25.371978208917565
+    },
+    "geojson_path": "aoi_5km_square.geojson"
+  },
+  "search": {
+    "stac_search_url": "https://planetarycomputer.microsoft.com/api/stac/v1/search",
+    "collection": "sentinel-2-l2a",
+    "datetime": "2026-07-01T00:00:00Z/2026-07-15T23:59:59Z",
+    "cloud_cover_lt": 10.0,
+    "retrieved_items": 1,
+    "returned_top_n": 1
+  },
+  "selected_item": {
+    "id": "S2B_MSIL2A_20260713T160509_R054_T17RMJ_20260713T193142",
+    "datetime": "2026-07-13T16:05:09.024000Z",
+    "eo:cloud_cover": 9.076248,
+    "platform": "Sentinel-2B",
+    "s2:tile_id": null
+  },
+  "downloads": {
+    "subset_visual_512_tif": "subset_visual_512_S2B_MSIL2A_20260713T160509_R054_T17RMJ_20260713T193142.tif",
+    "subset_visual_512_png": null
+  }
+}

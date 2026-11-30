@@ -1,0 +1,1 @@
+{"preview": {"artifact_ref": "test_fda68f2d/firms_data_availability_VIIRS_SNPP_SP.csv", "content": "data_id,min_date,max_date\nVIIRS_SNPP_SP,2012-01-20,2026-04-27", "delimiter": ",", "kind": "csv", "mime_type": "application/vnd.ms-excel", "name": "firms_data_availability_VIIRS_SNPP_SP.csv", "size_bytes": 61, "truncated": false}, "success": true}

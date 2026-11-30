@@ -1,0 +1,14 @@
+Austin, Texas — Public Libraries (OSM amenity=library) via Overpass API
+Generated (UTC): 2026-08-27T19:57:33Z
+Overpass endpoint: https://overpass-api.de/api/interpreter
+Place geocoded via OSMnx: Austin, Texas, USA
+BBOX WGS84 used for tiling: south=30.0985133, west=-97.9367663, north=30.5166255, east=-97.5605288
+Tiling: nx=3, ny=3
+OSM filter: nwr['amenity'='library']
+Total unique features (pre-clip): 11
+Features within Austin boundary (final): 7
+CRS: EPSG:4326
+Raw elements JSON: austin_tx_public_libraries_overpass_raw_elements.json
+CSV: austin_tx_public_libraries.csv
+GeoPackage: austin_tx_public_libraries.gpkg (layer: public_libraries)
+GeoJSON: austin_tx_public_libraries.geojson

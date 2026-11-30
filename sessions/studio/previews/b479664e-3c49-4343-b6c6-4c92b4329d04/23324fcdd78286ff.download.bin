@@ -1,0 +1,42 @@
+{
+  "selected_item_id": "S2A_MSIL2A_20260613T174731_R098_T13TDE_20260614T035755",
+  "selected_item_datetime": "2026-06-13T17:47:31.024000Z",
+  "selected_item_cloud_cover": 0.016672,
+  "asset_key": "visual",
+  "asset_roles": [
+    "data"
+  ],
+  "asset_type": "image/tiff; application=geotiff; profile=cloud-optimized",
+  "unsigned_href": "https://sentinel2l2a01.blob.core.windows.net/sentinel2-l2/13/T/DE/2026/06/13/S2A_MSIL2A_20260613T174731_N0512_R098_T13TDE_20260614T035755.SAFE/GRANULE/L2A_T13TDE_A057324_20260613T174741/IMG_DATA/R10m/T13TDE_20260613T174731_TCI_10m.tif",
+  "signed_href_prefix": "https://sentinel2l2a01.blob.core.windows.net/sentinel2-l2/13/T/DE/2026/06/13/S2A_MSIL2A_20260613T174731_N0512_R098_T13TDE_20260614T035755.SAFE/GRANULE/L2A_T13TDE_A057324_20260613T174741/IMG_DATA/R10m/",
+  "downloaded_raster_info": {
+    "path": "~/Library/Application Support/gis-co-scientist/outputs/71fd3c133784/b479664e-3c4/test_f3bb362d/S2A_MSIL2A_20260613T174731_R098_T13TDE_20260614T035755_visual.tif",
+    "driver": "GTiff",
+    "width": 10980,
+    "height": 10980,
+    "count": 3,
+    "dtype": "uint8",
+    "crs": "EPSG:32613",
+    "transform": [
+      10.0,
+      0.0,
+      399960.0,
+      0.0,
+      -10.0,
+      4500000.0
+    ],
+    "bounds": [
+      399960.0,
+      4390200.0,
+      509760.0,
+      4500000.0
+    ]
+  },
+  "search_constraints": {
+    "collection": "sentinel-2-l2a",
+    "datetime_start": "2026-06-01T00:00:00Z",
+    "datetime_end": "2026-06-30T23:59:59Z",
+    "cloud_cover_lt": 20,
+    "intersects": "Boulder County, Colorado, USA (Nominatim boundary)"
+  }
+}

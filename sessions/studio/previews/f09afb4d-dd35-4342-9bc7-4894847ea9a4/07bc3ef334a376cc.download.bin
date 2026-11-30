@@ -1,0 +1,32 @@
+{
+  "title": "NHD Flowline features within bbox around Minneapolis, MN (Upper Mississippi)",
+  "created_utc": "2026-09-02T08:10:00.659581+00:00",
+  "data_source": "USGS National Hydrography Dataset (NHD) via hydro.nationalmap.gov ArcGIS REST",
+  "service_url": "https://hydro.nationalmap.gov/arcgis/rest/services/nhd/MapServer",
+  "layer_id": 4,
+  "layer_name": "Flowline - Small Scale",
+  "query_url": "https://hydro.nationalmap.gov/arcgis/rest/services/nhd/MapServer/4/query",
+  "query_format": "geojson",
+  "bbox_wgs84": {
+    "minx": -93.64580077472077,
+    "miny": 44.61735361874166,
+    "maxx": -92.88513762527923,
+    "maxy": 45.33722260014129
+  },
+  "bbox_debug": {
+    "place": "Minneapolis, Minnesota, USA",
+    "center_lon": -93.2654692,
+    "center_lat": 44.9772995,
+    "half_height_km": 40.0,
+    "half_width_km": 30.0
+  },
+  "spatial_filter": "esriSpatialRelIntersects envelope",
+  "out_fields": "*",
+  "out_sr_epsg": 4326,
+  "feature_count": 1447,
+  "files": {
+    "geojson": "~\\AppData\\Local\\gis-co-scientist\\outputs\\71fd3c133784\\f09afb4d-dd3\\test_e1253f80\\nhd_flowline_upper_mississippi_minneapolis_bbox.geojson",
+    "gpkg": "~\\AppData\\Local\\gis-co-scientist\\outputs\\71fd3c133784\\f09afb4d-dd3\\test_e1253f80\\nhd_flowline_upper_mississippi_minneapolis_bbox.gpkg",
+    "gpkg_layer": "NHDFlowline_bbox"
+  }
+}

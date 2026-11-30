@@ -1,0 +1,26 @@
+{
+  "title": "Hospitals in Portland, Oregon (OSM amenity=hospital) within Nominatim-derived bounding box",
+  "created_utc": "2026-08-28T21:15:19.302100+00:00",
+  "data_source": "OpenStreetMap via Overpass API",
+  "overpass_endpoint_used": "https://overpass-api.de/api/interpreter",
+  "overpass_query": "[out:json][timeout:120];\n    (\n      node[\"amenity\"=\"hospital\"](45.432536,-122.8367489,45.6528812,-122.4720252);\n      way[\"amenity\"=\"hospital\"](45.432536,-122.8367489,45.6528812,-122.4720252);\n      relation[\"amenity\"=\"hospital\"](45.432536,-122.8367489,45.6528812,-122.4720252);\n    );\n    out tags center;",
+  "place_geocoded": "Portland, Oregon, USA",
+  "nominatim_bbox": {
+    "south": 45.432536,
+    "west": -122.8367489,
+    "north": 45.6528812,
+    "east": -122.4720252
+  },
+  "crs_primary": "EPSG:4326",
+  "crs_projected": "EPSG:32610",
+  "feature_count": 16,
+  "outputs": {
+    "bbox_geojson": "~/Library/Application Support/gis-co-scientist/outputs/71fd3c133784/3fc22d54-fa8/test_b3760f6e/portland_or_bbox.geojson",
+    "raw_overpass_json": "~/Library/Application Support/gis-co-scientist/outputs/71fd3c133784/3fc22d54-fa8/test_b3760f6e/overpass_raw_response.json",
+    "hospitals_gpkg": "~/Library/Application Support/gis-co-scientist/outputs/71fd3c133784/3fc22d54-fa8/test_b3760f6e/hospitals_portland_or_bbox.gpkg",
+    "hospitals_geojson": "~/Library/Application Support/gis-co-scientist/outputs/71fd3c133784/3fc22d54-fa8/test_b3760f6e/hospitals_portland_or_bbox.geojson",
+    "hospitals_csv": "~/Library/Application Support/gis-co-scientist/outputs/71fd3c133784/3fc22d54-fa8/test_b3760f6e/hospitals_portland_or_bbox.csv",
+    "hospitals_projected_gpkg": "~/Library/Application Support/gis-co-scientist/outputs/71fd3c133784/3fc22d54-fa8/test_b3760f6e/hospitals_portland_or_bbox_utm10n.gpkg"
+  },
+  "notes": "Geometries are points: OSM nodes use their coordinates; ways/relations use Overpass 'center' coordinates."
+}

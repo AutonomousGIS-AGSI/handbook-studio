@@ -1,0 +1,45 @@
+{
+  "source": "CDC PLACES County Data (Socrata SODA / SoQL)",
+  "dataset_view_id": "swc5-untb",
+  "endpoint": "https://data.cdc.gov/resource/swc5-untb.json",
+  "download_utc": "2026-09-02T18:45:40.102717+00:00",
+  "filters": {
+    "where": "stateabbr='FL' AND measureid='DIABETES' AND datavaluetypeid='CrdPrv' AND year in ('2022','2023','2024','2025')",
+    "years": [
+      2022,
+      2023,
+      2024,
+      2025
+    ],
+    "stateabbr": "FL",
+    "measureid": "DIABETES",
+    "datavaluetypeid": "CrdPrv"
+  },
+  "select": [
+    "year",
+    "locationid",
+    "locationname",
+    "statedesc",
+    "stateabbr",
+    "measure",
+    "measureid",
+    "data_value_type",
+    "datavaluetypeid",
+    "data_value",
+    "low_confidence_limit",
+    "high_confidence_limit",
+    "totalpopulation",
+    "totalpop18plus"
+  ],
+  "order_by": "locationid,year",
+  "estimated_rows": 67,
+  "downloaded_rows": 67,
+  "discovered_diabetes_measures": [
+    {
+      "measureid": "DIABETES",
+      "measure": "Diagnosed diabetes among adults"
+    }
+  ],
+  "app_token_used": false,
+  "output_csv": "~\\AppData\\Local\\gis-co-scientist\\outputs\\71fd3c133784\\19ed68ce-41a\\test_9796bbc5\\cdc_places_county_FL_DIABETES_CrdPrv_2022_2025.csv"
+}

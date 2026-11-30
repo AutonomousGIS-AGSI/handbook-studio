@@ -1,0 +1,44 @@
+{
+  "title": "NHD Flowline features within bbox near Minneapolis, Minnesota",
+  "created_utc": "2026-08-28T21:49:06.832655+00:00",
+  "source": {
+    "name": "USGS National Hydrography Dataset (NHD) - The National Map Hydro (ArcGIS REST)",
+    "service_url": "https://hydro.nationalmap.gov/arcgis/rest/services/nhd/MapServer",
+    "layer_id": 6,
+    "layer_name": "Flowline - Large Scale",
+    "layer_url": "https://hydro.nationalmap.gov/arcgis/rest/services/nhd/MapServer/6",
+    "query_url": "https://hydro.nationalmap.gov/arcgis/rest/services/nhd/MapServer/6/query"
+  },
+  "spatial_filter": {
+    "type": "bbox",
+    "bbox_epsg": 4326,
+    "bbox": [
+      -93.4,
+      44.85,
+      -92.85,
+      45.3
+    ],
+    "bbox_wkt": "POLYGON ((-92.85 44.85, -92.85 45.3, -93.4 45.3, -93.4 44.85, -92.85 44.85))",
+    "spatialRel": "esriSpatialRelIntersects"
+  },
+  "request_params": {
+    "where": "1=1",
+    "outFields": "*",
+    "outSR": 4326,
+    "geometryType": "esriGeometryEnvelope",
+    "page_size": 2000,
+    "objectid_field": "OBJECTID"
+  },
+  "output": {
+    "directory": "~/Library/Application Support/gis-co-scientist/outputs/71fd3c133784/2595928c-a2a/test_191df969",
+    "gpkg_path": "~/Library/Application Support/gis-co-scientist/outputs/71fd3c133784/2595928c-a2a/test_191df969/nhd_flowline_minneapolis_bbox.gpkg",
+    "gpkg_layer": "NHDFlowline_bbox",
+    "geojson_path": "~/Library/Application Support/gis-co-scientist/outputs/71fd3c133784/2595928c-a2a/test_191df969/nhd_flowline_minneapolis_bbox.geojson",
+    "feature_count": 3275,
+    "crs": "EPSG:4326"
+  },
+  "notes": [
+    "Geometry converted from ESRI JSON (paths) to shapely LineString/MultiLineString.",
+    "If you need a different bbox extent, adjust bbox_w, bbox_s, bbox_e, bbox_n and rerun."
+  ]
+}

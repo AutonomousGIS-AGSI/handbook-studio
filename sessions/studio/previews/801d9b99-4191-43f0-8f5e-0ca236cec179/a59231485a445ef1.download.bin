@@ -1,0 +1,95 @@
+{
+  "task": "Natural Earth 1:50m Rivers + Lake Centerlines subset to Germany",
+  "outputs": {
+    "germany_subset_gpkg": "~\\AppData\\Local\\gis-co-scientist\\outputs\\71fd3c133784\\801d9b99-419\\test_b0ba94ed\\ne_50m_rivers_lake_centerlines_germany.gpkg",
+    "germany_subset_layer": "rivers_lake_centerlines_germany",
+    "rivers_zip": "~\\AppData\\Local\\gis-co-scientist\\outputs\\71fd3c133784\\801d9b99-419\\test_b0ba94ed\\ne_50m_rivers_lake_centerlines.zip",
+    "rivers_extracted_dir": "~\\AppData\\Local\\gis-co-scientist\\outputs\\71fd3c133784\\801d9b99-419\\test_b0ba94ed\\ne_50m_rivers_lake_centerlines_extracted",
+    "countries_zip": "~\\AppData\\Local\\gis-co-scientist\\outputs\\71fd3c133784\\801d9b99-419\\test_b0ba94ed\\ne_110m_admin_0_countries.zip",
+    "countries_extracted_dir": "~\\AppData\\Local\\gis-co-scientist\\outputs\\71fd3c133784\\801d9b99-419\\test_b0ba94ed\\ne_110m_admin_0_countries_extracted"
+  },
+  "sources": {
+    "rivers": {
+      "url": "https://naciscdn.org/naturalearth/50m/physical/ne_50m_rivers_lake_centerlines.zip",
+      "zip_path": "~\\AppData\\Local\\gis-co-scientist\\outputs\\71fd3c133784\\801d9b99-419\\test_b0ba94ed\\ne_50m_rivers_lake_centerlines.zip",
+      "content_length": "504454"
+    },
+    "countries_boundary": {
+      "url": "https://naciscdn.org/naturalearth/110m/cultural/ne_110m_admin_0_countries.zip",
+      "zip_path": "~\\AppData\\Local\\gis-co-scientist\\outputs\\71fd3c133784\\801d9b99-419\\test_b0ba94ed\\ne_110m_admin_0_countries.zip",
+      "content_length": "214976"
+    },
+    "downloads_page_used_for_discovery": "https://www.naturalearthdata.com/downloads/50m-physical-vectors/"
+  },
+  "evidence": {
+    "rivers_shapefile_opened": "~\\AppData\\Local\\gis-co-scientist\\outputs\\71fd3c133784\\801d9b99-419\\test_b0ba94ed\\ne_50m_rivers_lake_centerlines_extracted\\ne_50m_rivers_lake_centerlines.shp",
+    "countries_shapefile_opened": "~\\AppData\\Local\\gis-co-scientist\\outputs\\71fd3c133784\\801d9b99-419\\test_b0ba94ed\\ne_110m_admin_0_countries_extracted\\ne_110m_admin_0_countries.shp",
+    "rivers_feature_count_global": 478,
+    "rivers_feature_count_germany": 7,
+    "countries_feature_count": 177,
+    "crs_rivers": "EPSG:4326",
+    "crs_countries": "EPSG:4326",
+    "extracted_files_rivers": [
+      "ne_50m_rivers_lake_centerlines.README.html",
+      "ne_50m_rivers_lake_centerlines.VERSION.txt",
+      "ne_50m_rivers_lake_centerlines.cpg",
+      "ne_50m_rivers_lake_centerlines.dbf",
+      "ne_50m_rivers_lake_centerlines.prj",
+      "ne_50m_rivers_lake_centerlines.shp",
+      "ne_50m_rivers_lake_centerlines.shx"
+    ],
+    "extracted_files_countries": [
+      "ne_110m_admin_0_countries.README.html",
+      "ne_110m_admin_0_countries.VERSION.txt",
+      "ne_110m_admin_0_countries.cpg",
+      "ne_110m_admin_0_countries.dbf",
+      "ne_110m_admin_0_countries.prj",
+      "ne_110m_admin_0_countries.shp",
+      "ne_110m_admin_0_countries.shx"
+    ],
+    "rivers_fields": [
+      "scalerank",
+      "featurecla",
+      "name",
+      "note",
+      "min_zoom",
+      "name_alt",
+      "min_label",
+      "name_en",
+      "label",
+      "wikidataid",
+      "name_ar",
+      "name_bn",
+      "name_de",
+      "name_es",
+      "name_fr",
+      "name_el",
+      "name_hi",
+      "name_hu",
+      "name_id",
+      "name_it",
+      "name_ja",
+      "name_ko",
+      "name_nl",
+      "name_pl",
+      "name_pt",
+      "name_ru",
+      "name_sv",
+      "name_tr",
+      "name_vi",
+      "name_zh",
+      "ne_id",
+      "name_fa",
+      "name_he",
+      "name_uk",
+      "name_ur",
+      "name_zht",
+      "geometry"
+    ]
+  },
+  "notes": [
+    "Natural Earth downloads are static ZIPs; server-side spatial filtering is not available.",
+    "Germany boundary used here comes from Natural Earth Admin-0 Countries (110m), which is coarse but sufficient for subsetting.",
+    "If naturalearthdata.com download wrapper links are unstable (HTTP 500), this script prefers the stable NACIS CDN asset host."
+  ]
+}

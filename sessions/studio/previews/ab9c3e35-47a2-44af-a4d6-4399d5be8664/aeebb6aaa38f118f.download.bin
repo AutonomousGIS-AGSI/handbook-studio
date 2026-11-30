@@ -1,0 +1,66 @@
+{
+  "query": {
+    "place": "Salem, Oregon, USA",
+    "geocoded_center_wgs84": {
+      "lon": -123.033121,
+      "lat": 44.9391565
+    },
+    "aoi_bbox_wgs84": [
+      -123.06478189740223,
+      44.91663782630394,
+      -123.00143534713233,
+      44.96166630771357
+    ],
+    "aoi_size_meters": {
+      "width": 5000,
+      "height": 5000
+    },
+    "datetime_range": "2026-05-01T00:00:00Z/2026-05-15T23:59:59Z",
+    "cloud_cover_lt": 15,
+    "collection": "sentinel-2-l2a",
+    "page_limit": 100,
+    "search_endpoint": "https://earth-search.aws.element84.com/v1/search"
+  },
+  "selected_item": {
+    "id": "S2A_10TDQ_20260511_1_L2A",
+    "datetime": "2026-05-11T19:22:24.216000Z",
+    "eo:cloud_cover": 0.360145,
+    "stac_item_saved_first_page_geojson": "earth_search_sentinel2l2a_items_first_page.geojson"
+  },
+  "selected_asset": {
+    "key": "visual",
+    "href": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/10/T/DQ/2026/5/S2A_10TDQ_20260511_1_L2A/TCI.tif"
+  },
+  "subset": {
+    "path": "sentinel2_visual_subset_512px.tif",
+    "pixel_window": {
+      "col_off": 9486,
+      "row_off": 2128,
+      "width": 512,
+      "height": 512
+    },
+    "dataset_info": {
+      "crs": "EPSG:32610",
+      "transform": [
+        10.0,
+        0.0,
+        399960.0,
+        0.0,
+        -10.0,
+        5000040.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "width": 10980,
+      "height": 10980,
+      "count": 3,
+      "dtype": "uint8"
+    },
+    "subset_size_pixels": {
+      "width": 512,
+      "height": 512
+    }
+  },
+  "created_utc": "2026-09-03T16:51:59Z"
+}

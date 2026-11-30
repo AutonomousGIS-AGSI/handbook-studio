@@ -1,0 +1,35 @@
+{
+  "source": "NOAA Continually Updated Shoreline Product (CUSP) - NOAA_Coastal_Shoreline / CUSPLine (ArcGIS FeatureServer layer 0)",
+  "base_url": "https://services.arcgis.com/rD2ylXRs80UroD90/ArcGIS/rest/services/NOAA_Coastal_Shoreline/FeatureServer/0",
+  "query_url": "https://services.arcgis.com/rD2ylXRs80UroD90/ArcGIS/rest/services/NOAA_Coastal_Shoreline/FeatureServer/0/query",
+  "geocoded_place": "Miami Beach, Florida, USA",
+  "center_wgs84": {
+    "lon": -80.1353006,
+    "lat": 25.7929198
+  },
+  "bbox_3857_meters": {
+    "xmin": -8923120.85735791,
+    "ymin": 2970955.6975137144,
+    "xmax": -8918120.85735791,
+    "ymax": 2975955.6975137144
+  },
+  "bbox_wgs84_approx": {
+    "xmin": -80.15775848210299,
+    "ymin": 25.7726976154938,
+    "xmax": -80.11284271789701,
+    "ymax": 25.813138535880395
+  },
+  "query_params_template": {
+    "f": "geojson",
+    "where": "1=1",
+    "outFields": "*",
+    "returnGeometry": true,
+    "geometryType": "esriGeometryEnvelope",
+    "inSR": 3857,
+    "outSR": 4326,
+    "spatialRel": "esriSpatialRelIntersects",
+    "resultRecordCount": 2000
+  },
+  "estimated_count": 0,
+  "downloaded_feature_count": 0
+}

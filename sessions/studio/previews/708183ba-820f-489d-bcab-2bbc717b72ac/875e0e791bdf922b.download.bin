@@ -1,0 +1,32 @@
+{
+  "source": "Earth Search STAC (Element84)",
+  "base_url": "https://earth-search.aws.element84.com/v1",
+  "collection": "sentinel-2-l2a",
+  "place": "Barstow, California, USA",
+  "center_lonlat": [
+    -117.0472091757367,
+    34.86604669112507
+  ],
+  "aoi_square_m": {
+    "width_m": 5000,
+    "height_m": 5000,
+    "utm_epsg": 32611
+  },
+  "bbox_lonlat": [
+    -117.07458178072719,
+    34.84348887121813,
+    -117.01985149975363,
+    34.88859829265134
+  ],
+  "datetime_interval": "2026-07-01T00:00:00Z/2026-07-16T00:00:00Z",
+  "cloud_filter": {
+    "eo:cloud_cover": {
+      "lt": 5
+    }
+  },
+  "server_search_limit": 50,
+  "final_limit": 5,
+  "matched_downloaded_count_client_side": 2,
+  "returned_count": 2,
+  "retrieved_utc": "2026-09-03T01:22:30Z"
+}

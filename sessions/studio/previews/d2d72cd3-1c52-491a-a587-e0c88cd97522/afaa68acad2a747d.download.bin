@@ -1,0 +1,62 @@
+{
+  "task": "FIRMS active fire detections within last 5 years for Sydney, Australia",
+  "created_utc": "2026-08-27T15:26:28Z",
+  "place_query": "Sydney, New South Wales, Australia",
+  "bbox_wsen": [
+    150.16082500000002,
+    -34.3598367,
+    151.443898,
+    -33.2641864
+  ],
+  "area_coordinates_param": "150.160825,-34.359837,151.443898,-33.264186",
+  "sources": [
+    "VIIRS_SNPP_SP",
+    "VIIRS_SNPP_NRT"
+  ],
+  "date_range": {
+    "start": "2021-08-27",
+    "end": "2026-08-27"
+  },
+  "api_base_url": "https://firms.modaps.eosdis.nasa.gov",
+  "endpoints": {
+    "data_availability": "/api/data_availability/csv/{MAP_KEY}/{SOURCE}",
+    "area_csv": "/api/area/csv/{MAP_KEY}/{SOURCE}/{AREA_COORDINATES}/{DAY_RANGE}/{DATE}"
+  },
+  "requests": {
+    "planned": 732,
+    "successful_windows": 732,
+    "skipped_windows": 0
+  },
+  "outputs": {
+    "availability_files": [
+      "firms_data_availability_VIIRS_SNPP_SP.csv",
+      "firms_data_availability_VIIRS_SNPP_NRT.csv"
+    ],
+    "raw_windows_dir": "raw_firms_csv_windows",
+    "consolidated_csv": "sydney_active_fire_detections_last5y.csv",
+    "geopackage": "sydney_active_fire_detections_last5y.gpkg",
+    "geopackage_layer": "detections"
+  },
+  "row_count_consolidated": 3166,
+  "columns_consolidated": [
+    "latitude",
+    "longitude",
+    "bright_ti4",
+    "scan",
+    "track",
+    "acq_date",
+    "acq_time",
+    "satellite",
+    "instrument",
+    "confidence",
+    "version",
+    "bright_ti5",
+    "frp",
+    "daynight",
+    "type",
+    "source",
+    "area_coordinates",
+    "window_start",
+    "window_end"
+  ]
+}

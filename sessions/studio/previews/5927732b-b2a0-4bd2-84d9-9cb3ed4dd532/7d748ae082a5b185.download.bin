@@ -1,0 +1,35 @@
+{
+  "source": "USGS Quaternary Fault and Fold Database (ArcGIS FeatureServer layer 5: Qfaults)",
+  "base_url": "https://services.arcgis.com/v01gqwM5QqNysAAi/ArcGIS/rest/services/USGS_Quaternary_Fault_and_Fold_Database/FeatureServer/5",
+  "query": {
+    "where": "1=1",
+    "spatial_filter": "esriSpatialRelIntersects",
+    "geometryType": "esriGeometryEnvelope",
+    "bbox_wgs84": {
+      "xmin": -112.101,
+      "ymin": 40.7,
+      "xmax": -111.8,
+      "ymax": 40.85
+    },
+    "inSR": 4326,
+    "outSR": 4326
+  },
+  "downloaded_at_utc": "2026-09-03T13:39:48.589755+00:00",
+  "estimated_count": 28,
+  "downloaded_feature_count": 28,
+  "objectid_count": 28,
+  "fault_name_field_selected": "fault_name",
+  "fault_age_field_selected": "age",
+  "name_like_fields_detected": [
+    "fault_name",
+    "section_name"
+  ],
+  "age_like_fields_detected": [
+    "age"
+  ],
+  "files": {
+    "full_geojson": "qfaults_salt_lake_city_full.geojson",
+    "selected_geojson": "qfaults_salt_lake_city_selected_fields.geojson",
+    "selected_csv": "qfaults_salt_lake_city_selected_fields.csv"
+  }
+}

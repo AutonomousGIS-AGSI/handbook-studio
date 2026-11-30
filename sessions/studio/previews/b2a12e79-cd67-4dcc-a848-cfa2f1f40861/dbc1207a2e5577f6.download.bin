@@ -1,0 +1,29 @@
+{
+  "source": "https://services.arcgis.com/v01gqwM5QqNysAAi/ArcGIS/rest/services/Manager_Name_PADUS/FeatureServer/0",
+  "layer": 0,
+  "group_field": "Pub_Access",
+  "object_id_field": "OBJECTID",
+  "record_count": 4,
+  "results": [
+    {
+      "public_access": "Open Access",
+      "public_access_raw": "OA",
+      "feature_count": 264725
+    },
+    {
+      "public_access": "Closed",
+      "public_access_raw": "XA",
+      "feature_count": 232447
+    },
+    {
+      "public_access": "Unknown",
+      "public_access_raw": "UK",
+      "feature_count": 113226
+    },
+    {
+      "public_access": "Restricted Access",
+      "public_access_raw": "RA",
+      "feature_count": 44937
+    }
+  ]
+}

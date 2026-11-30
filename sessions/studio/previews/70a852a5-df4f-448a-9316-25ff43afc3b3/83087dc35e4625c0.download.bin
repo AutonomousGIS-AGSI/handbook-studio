@@ -1,0 +1,38 @@
+{
+  "source": "USGS PAD-US (ArcGIS FeatureServer via ArcGIS Online)",
+  "arcgis_item": {
+    "id": "6d22079f41c440be92bcc4d87f36ffc4",
+    "title": "PAD-US 4.0 Fee Managers (USGS-DLV-bookmark)",
+    "owner": "tnm_help_USGS"
+  },
+  "service_url": "https://services.arcgis.com/v01gqwM5QqNysAAi/arcgis/rest/services/Fee_Managers_PADUS/FeatureServer",
+  "layer": {
+    "id": 0,
+    "name": "PADUS4_1FeeManagers"
+  },
+  "group_by_field": "Pub_Access",
+  "objectid_field": "OBJECTID",
+  "generated_utc": "20260902T171559Z",
+  "results": [
+    {
+      "access_value": "OA",
+      "access_label": "Open Access",
+      "feature_count": 222633
+    },
+    {
+      "access_value": "UK",
+      "access_label": "Unknown",
+      "feature_count": 39129
+    },
+    {
+      "access_value": "RA",
+      "access_label": "Restricted Access",
+      "feature_count": 21387
+    },
+    {
+      "access_value": "XA",
+      "access_label": "Closed",
+      "feature_count": 15095
+    }
+  ]
+}

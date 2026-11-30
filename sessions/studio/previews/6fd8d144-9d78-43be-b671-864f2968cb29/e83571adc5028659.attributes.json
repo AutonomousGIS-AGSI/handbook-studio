@@ -1,0 +1,1 @@
+{"columns":["place","minx","miny","maxx","maxy"],"kind":"table","name":"sacramento_bbox.gpkg","returned_rows":1,"rows":[{"maxx":-121.35274,"maxy":38.695506,"minx":-121.57012,"miny":38.427714,"place":"Sacramento, California, USA"}],"success":true,"total_rows":1}

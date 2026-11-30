@@ -1,0 +1,58 @@
+{
+  "task": "County-level crude diabetes prevalence estimates for Miami-Dade County, Florida",
+  "source": "CDC PLACES via Socrata (SoQL)",
+  "domain": "data.cdc.gov",
+  "places_release_year": 2022,
+  "dataset": {
+    "id": "duw2-7jbt",
+    "title": "PLACES: Local Data for Better Health, County Data 2022 release"
+  },
+  "filters": {
+    "location_fips": "12086",
+    "measure": {
+      "measureid": "STROKE",
+      "measurename": null
+    },
+    "data_value_type": {
+      "datavaluetypeid": "CrdPrv",
+      "datavaluetypename": "Crude prevalence"
+    },
+    "soql_where": "locationid = '12086' AND measureid = 'STROKE' AND datavaluetypeid = 'CrdPrv'",
+    "soql_select": [
+      "year",
+      "locationid",
+      "locationname",
+      "stateabbr",
+      "measureid",
+      "datavaluetypeid",
+      "data_value_type",
+      "data_value",
+      "totalpopulation",
+      "geolocation"
+    ]
+  },
+  "outputs": {
+    "csv": "~\\AppData\\Local\\gis-co-scientist\\outputs\\71fd3c133784\\3d7257ef-3cc\\test_d53b1104\\cdc_places_2022_county_miami_dade_diabetes_crude.csv",
+    "view_metadata_json": "~\\AppData\\Local\\gis-co-scientist\\outputs\\71fd3c133784\\3d7257ef-3cc\\test_d53b1104\\cdc_places_2022_county_miami_dade_diabetes_crude.view_metadata.json",
+    "metadata_json": "~\\AppData\\Local\\gis-co-scientist\\outputs\\71fd3c133784\\3d7257ef-3cc\\test_d53b1104\\cdc_places_2022_county_miami_dade_diabetes_crude.metadata.json",
+    "gpkg": "~\\AppData\\Local\\gis-co-scientist\\outputs\\71fd3c133784\\3d7257ef-3cc\\test_d53b1104\\cdc_places_2022_county_miami_dade_diabetes_crude.gpkg",
+    "gpkg_layer": "miami_dade_diabetes_crude_2022"
+  },
+  "row_count": 1,
+  "columns": [
+    "year",
+    "locationid",
+    "locationname",
+    "stateabbr",
+    "measureid",
+    "datavaluetypeid",
+    "data_value_type",
+    "data_value",
+    "totalpopulation",
+    "geolocation",
+    "places_release_year",
+    "places_dataset_id",
+    "places_dataset_title"
+  ],
+  "download_timestamp_local": "2026-09-03 11:31:44"
+}

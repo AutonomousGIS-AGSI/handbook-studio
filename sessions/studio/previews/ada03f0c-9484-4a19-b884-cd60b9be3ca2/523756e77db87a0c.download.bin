@@ -1,0 +1,60 @@
+{
+  "created_utc": "2026-09-03T01:02:21Z",
+  "source": {
+    "stac_api": "https://earth-search.aws.element84.com/v1",
+    "collection": "sentinel-2-l2a",
+    "search_payload": {
+      "collections": [
+        "sentinel-2-l2a"
+      ],
+      "bbox": [
+        -80.6,
+        36.8,
+        -74.6,
+        43.1
+      ],
+      "datetime": "2026-01-01T00:00:00Z/2026-12-31T23:59:59Z",
+      "query": {
+        "eo:cloud_cover": {
+          "lt": 5
+        }
+      },
+      "limit": 200
+    }
+  },
+  "aoi_bbox_lonlat": [
+    -80.6,
+    36.8,
+    -74.6,
+    43.1
+  ],
+  "filter": {
+    "eo:cloud_cover": {
+      "lt": 5
+    },
+    "datetime": "2026-01-01T00:00:00Z/2026-12-31T23:59:59Z"
+  },
+  "results": {
+    "unique_item_count": 693
+  },
+  "least_cloudy_item": {
+    "id": "S2C_18SUG_20260102_0_L2A",
+    "datetime": "2026-01-02T16:12:48.316000Z",
+    "eo:cloud_cover": 0
+  },
+  "subset": {
+    "asset_key": "visual",
+    "asset_href": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/18/S/UG/2026/1/S2C_18SUG_20260102_0_L2A/TCI.tif",
+    "window": {
+      "center": true,
+      "width": 512,
+      "height": 512
+    }
+  },
+  "outputs": {
+    "items_json": "~\\AppData\\Local\\gis-co-scientist\\outputs\\71fd3c133784\\ada03f0c-948\\test_9af1ba7a\\chesapeake_2026_cloudlt5_sentinel2l2a_items.json",
+    "items_csv": "~\\AppData\\Local\\gis-co-scientist\\outputs\\71fd3c133784\\ada03f0c-948\\test_9af1ba7a\\chesapeake_2026_cloudlt5_sentinel2l2a_items.csv",
+    "best_item_json": "~\\AppData\\Local\\gis-co-scientist\\outputs\\71fd3c133784\\ada03f0c-948\\test_9af1ba7a\\S2C_18SUG_20260102_0_L2A_stac_item.json",
+    "subset_geotiff": "~\\AppData\\Local\\gis-co-scientist\\outputs\\71fd3c133784\\ada03f0c-948\\test_9af1ba7a\\S2C_18SUG_20260102_0_L2A_visual_center_512x512.tif"
+  }
+}

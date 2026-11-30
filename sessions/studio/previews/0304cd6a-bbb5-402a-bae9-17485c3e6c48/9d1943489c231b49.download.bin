@@ -1,0 +1,36 @@
+{
+  "source": "NOAA Continually Updated Shoreline Product (CUSP)",
+  "service_layer": "https://services.arcgis.com/rD2ylXRs80UroD90/ArcGIS/rest/services/NOAA_Coastal_Shoreline/FeatureServer/0",
+  "query_url": "https://services.arcgis.com/rD2ylXRs80UroD90/ArcGIS/rest/services/NOAA_Coastal_Shoreline/FeatureServer/0/query",
+  "place_geocoded": "Virginia Beach, Virginia, USA",
+  "buffer_m": 10000,
+  "bbox_inSR_used": 6416,
+  "bbox_used": [
+    19346603.27183709,
+    4049933.2552310964,
+    19570840.220937196,
+    4283387.150149841
+  ],
+  "bbox_utm26918_for_reference": [
+    380474.37145253335,
+    4035353.1255450672,
+    435546.98236774013,
+    4108771.199659448
+  ],
+  "geometryType": "esriGeometryEnvelope",
+  "spatialRel": "esriSpatialRelIntersects",
+  "where": "1=1",
+  "outFields": [
+    "OBJECTID",
+    "SOURCE_ID",
+    "SRC_DATE",
+    "VER_DATE",
+    "SRC_RESOLU",
+    "SRC_CITA"
+  ],
+  "outSR": 4326,
+  "page_size": 2000,
+  "estimated_count": 0,
+  "downloaded_features": 0,
+  "download_time_utc": "2026-09-03T14:17:51Z"
+}

@@ -1,0 +1,32 @@
+{
+  "created_utc": "2026-09-03T14:43:40.317464+00:00",
+  "source": {
+    "name": "NOAA Continually Updated Shoreline Product (CUSP)",
+    "layer": "NOAA_Coastal_Shoreline / CUSPLine (FeatureServer layer 0)",
+    "base_url": "https://services.arcgis.com/rD2ylXRs80UroD90/ArcGIS/rest/services/NOAA_Coastal_Shoreline/FeatureServer/0",
+    "query_url": "https://services.arcgis.com/rD2ylXRs80UroD90/ArcGIS/rest/services/NOAA_Coastal_Shoreline/FeatureServer/0/query"
+  },
+  "geocode": {
+    "place": "Cape Cod, Massachusetts, USA",
+    "bbox_wgs84": {
+      "xmin": -70.6879807,
+      "ymin": 41.514967,
+      "xmax": -69.9289978,
+      "ymax": 42.08253
+    }
+  },
+  "query": {
+    "where": "1=1",
+    "spatialRel": "esriSpatialRelIntersects",
+    "geometryType": "esriGeometryEnvelope",
+    "inSR": 4326,
+    "outSR": 4326,
+    "page_size": 2000,
+    "maxRecordCount": 2000,
+    "oid_field_used_for_dedup": "OBJECTID"
+  },
+  "results": {
+    "returnCountOnly_count": 0,
+    "downloaded_unique_features": 0
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "title": "PAD-US 4.1 Manager Name protected areas - Boulder, Colorado",
+  "source": {
+    "name": "USGS PAD-US 4.1 Manager Name (ArcGIS FeatureServer Layer 0)",
+    "layer_url": "https://services.arcgis.com/v01gqwM5QqNysAAi/ArcGIS/rest/services/Manager_Name_PADUS/FeatureServer/0",
+    "query_url": "https://services.arcgis.com/v01gqwM5QqNysAAi/ArcGIS/rest/services/Manager_Name_PADUS/FeatureServer/0/query"
+  },
+  "place": "Boulder, Colorado, USA",
+  "boulder_boundary_source": "OSM Nominatim via osmnx.geocode_to_gdf",
+  "server_query": {
+    "spatial_filter": "envelope intersects (WGS84) then local clip to Boulder boundary",
+    "envelope_wgs84": {
+      "xmin": -105.3014509,
+      "ymin": 39.9569362,
+      "xmax": -105.1780988,
+      "ymax": 40.0944658,
+      "spatialReference": {
+        "wkid": 4326
+      }
+    },
+    "where": "1=1",
+    "out_fields": "*",
+    "out_sr": 4326,
+    "object_id_field": "OBJECTID",
+    "max_record_count": 2000
+  },
+  "counts": {
+    "object_ids_matched_envelope": 621,
+    "features_downloaded_envelope_raw": 621,
+    "features_after_boulder_clip": 326
+  },
+  "outputs": {
+    "raw_envelope_geojson": "~/Library/Application Support/gis-co-scientist/outputs/71fd3c133784/734566d5-d74/test_ecad7468/padus4p1_manager_name_boulder_envelope_raw.geojson",
+    "boulder_clipped_geojson": "~/Library/Application Support/gis-co-scientist/outputs/71fd3c133784/734566d5-d74/test_ecad7468/padus4p1_manager_name_boulder_co.geojson"
+  },
+  "created_utc": "2026-08-29T04:23:52.218937+00:00",
+  "crs": "EPSG:4326"
+}

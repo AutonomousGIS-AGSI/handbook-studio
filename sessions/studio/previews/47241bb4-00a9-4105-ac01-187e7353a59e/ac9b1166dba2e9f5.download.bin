@@ -1,0 +1,88 @@
+{
+  "source": "Microsoft Planetary Computer STAC (sentinel-2-l2a)",
+  "place": "Eiffel Tower, Paris, France",
+  "eiffel_tower_lon_lat": [
+    2.2945006,
+    48.8582599
+  ],
+  "selected_item": {
+    "id": "S2B_MSIL2A_20260812T104619_R051_T31UDQ_20260812T131957",
+    "datetime": "2026-08-12T10:46:19.024000Z",
+    "cloud_cover": 0.001662,
+    "collection": "sentinel-2-l2a",
+    "properties_subset": {
+      "platform": "Sentinel-2B",
+      "constellation": "Sentinel 2",
+      "s2:tile_id": null,
+      "proj:epsg": 32631
+    }
+  },
+  "outputs": {
+    "B04": {
+      "out_tif": "~\\AppData\\Local\\gis-co-scientist\\outputs\\71fd3c133784\\47241bb4-00a\\test_d0cf1a5d\\S2B_MSIL2A_20260812T104619_R051_T31UDQ_20260812T131957_B04_512x512.tif",
+      "dtype": "uint16",
+      "crs": "EPSG:32631",
+      "transform": [
+        10.0,
+        0.0,
+        445690.0,
+        0.0,
+        -10.0,
+        5414500.0
+      ],
+      "center_lon_lat": [
+        2.2945006,
+        48.8582599
+      ],
+      "center_row_col": [
+        8808,
+        4829
+      ],
+      "window": {
+        "col_off": 4573.0,
+        "row_off": 8552.0,
+        "width": 512.0,
+        "height": 512.0
+      },
+      "pixel_size": [
+        10.0,
+        10.0
+      ],
+      "nodata": null,
+      "asset_href_signed": "https://sentinel2l2a01.blob.core.windows.net/sentinel2-l2/31/U/DQ/2026/08/12/S2B_MSIL2A_20260812T104619_N0512_R051_T31UDQ_20260812T131957.SAFE/GRANULE/L2A_T31UDQ_A049269_20260812T104805/IMG_DATA/R10m/T31UDQ_20260812T104619_B04_10m.tif?st=2026-08-31T21%3A26%3A26Z&se=2026-09-01T22%3A11%3A26Z&sp=rl&sv=2025-07-05&sr=c&skoid=9c8ff44a-6a2c-4dfb-b298-1c9212f64d9a&sktid=72f988bf-86f1-41af-91ab-2d7cd011db47&skt=2026-09-01T21%3A17%3A22Z&ske=2026-09-08T21%3A17%3A22Z&sks=b&skv=2025-07-05&sig=keQvkoko9LbPKMpfD4tOXvjP9BybKucmpmY3W6sw3Ng%3D"
+    },
+    "B08": {
+      "out_tif": "~\\AppData\\Local\\gis-co-scientist\\outputs\\71fd3c133784\\47241bb4-00a\\test_d0cf1a5d\\S2B_MSIL2A_20260812T104619_R051_T31UDQ_20260812T131957_B08_512x512.tif",
+      "dtype": "uint16",
+      "crs": "EPSG:32631",
+      "transform": [
+        10.0,
+        0.0,
+        445690.0,
+        0.0,
+        -10.0,
+        5414500.0
+      ],
+      "center_lon_lat": [
+        2.2945006,
+        48.8582599
+      ],
+      "center_row_col": [
+        8808,
+        4829
+      ],
+      "window": {
+        "col_off": 4573.0,
+        "row_off": 8552.0,
+        "width": 512.0,
+        "height": 512.0
+      },
+      "pixel_size": [
+        10.0,
+        10.0
+      ],
+      "nodata": null,
+      "asset_href_signed": "https://sentinel2l2a01.blob.core.windows.net/sentinel2-l2/31/U/DQ/2026/08/12/S2B_MSIL2A_20260812T104619_N0512_R051_T31UDQ_20260812T131957.SAFE/GRANULE/L2A_T31UDQ_A049269_20260812T104805/IMG_DATA/R10m/T31UDQ_20260812T104619_B08_10m.tif?st=2026-08-31T21%3A26%3A28Z&se=2026-09-01T22%3A11%3A28Z&sp=rl&sv=2025-07-05&sr=c&skoid=9c8ff44a-6a2c-4dfb-b298-1c9212f64d9a&sktid=72f988bf-86f1-41af-91ab-2d7cd011db47&skt=2026-09-01T21%3A26%3A10Z&ske=2026-09-08T21%3A26%3A10Z&sks=b&skv=2025-07-05&sig=GzgiH5OHMj9dOYyyG1xtpGzSM%2BhDAOfRdOcEna226g4%3D"
+    }
+  }
+}
